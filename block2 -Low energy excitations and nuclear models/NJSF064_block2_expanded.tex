@@ -814,13 +814,14 @@ The magnetic moment for a hole configuration is given by the corresponding singl
 Fig.~\ref{fig:schmidt} compares the Schmidt lines with the measured ground-state magnetic moments of nuclei that have one nucleon more (particle) or one nucleon less (hole) than a doubly magic core (${}^{16}$O, ${}^{40}$Ca, ${}^{48}$Ca, ${}^{56}$Ni, ${}^{132}$Sn, ${}^{208}$Pb). The orbit $n\ell j$ follows from the measured $I^\pi$; e.g.\ ${}^{39}$K ($\frac32^+$) is a proton hole in $1d_{3/2}$ ($\ell=2$, $j=\ell-\frac12$), and ${}^{57}$Cu ($\frac32^-$) is a proton in $2p_{3/2}$ ($\ell=1$, $j=\ell+\frac12$). We can see that:
 \begin{itemize}
 \item the light nuclei ${}^{15}$N, ${}^{17}$F, ${}^{15}$O, ${}^{17}$O, ${}^{39}$Ca and the heavy ${}^{207}$Pb are within $\approx0.1$--$0.15\,\mu_N$ of the Schmidt values, i.e.\ they are good single-particle (single-hole) states;
-\item larger deviations appear e.g.\ for ${}^{209}$Bi ($4.11\,\mu_N$ vs.\ $2.62\,\mu_N$), ${}^{207}$Tl ($1.88$ vs.\ $2.79$), ${}^{57}$Cu ($2.58$ vs.\ $3.79$) or ${}^{57}$Ni ($-0.80$ vs.\ $-1.91$);
+\item larger deviations appear e.g.\ for ${}^{209}$Bi ($4.09\,\mu_N$ vs.\ $2.62\,\mu_N$), ${}^{207}$Tl ($1.87$ vs.\ $2.79$), ${}^{57}$Cu ($2.59$ vs.\ $3.79$) or ${}^{57}$Ni ($-0.80$ vs.\ $-1.91$);
+\item the moments of all other odd-$A$ nuclei (small symbols) lie almost all between the two Schmidt lines and form two bands, one for $j=\ell+\frac12$ and one for $j=\ell-\frac12$; far from closed shells (e.g.\ deformed nuclei) the single-particle picture is only a rough guide. Values slightly outside the lines are possible, e.g.\ ${}^3$H ($2.98\,\mu_N$ vs.\ $2.79\,\mu_N$) and ${}^3$He ($-2.13$ vs.\ $-1.91$), due to meson-exchange currents not included in the single-nucleon operator $\op\mu$;
 \item the measured values are (almost) always shifted from the Schmidt line towards the other line, i.e.\ the spin contribution is reduced; the dashed lines show the result with $g_s^{\rm eff}=0.7\,g_s$ (see below).
 \end{itemize}
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=\linewidth]{schmidt_lines.png}
-    \caption{Schmidt lines $\mu(j)=j\big[g_\ell\pm(g_s-g_\ell)/(2\ell+1)\big]$ for $j=\ell+\frac12$ (blue) and $j=\ell-\frac12$ (red), for odd-proton (left) and odd-neutron (right) nuclei. The dashed lines use a quenched spin $g$-factor $g_s^{\rm eff}=0.7\,g_s$. Symbols: measured ground-state magnetic moments of doubly magic $\pm1$ nucleon nuclei; full symbols = particle (magic $+1$), open symbols = hole (magic $-1$), the colour indicating $j=\ell\pm\frac12$ of the occupied orbit. Data: N.~J.~Stone, At.\ Data Nucl.\ Data Tables \textbf{90} (2005) 75; IAEA report INDC(NDS)-0658 (2014).}
+    \caption{Schmidt lines $\mu(j)=j\big[g_\ell\pm(g_s-g_\ell)/(2\ell+1)\big]$ for $j=\ell+\frac12$ (blue) and $j=\ell-\frac12$ (red), for odd-proton (left) and odd-neutron (right) nuclei. The dashed lines use a quenched spin $g$-factor $g_s^{\rm eff}=0.7\,g_s$. Large symbols: measured ground-state magnetic moments of doubly magic $\pm1$ nucleon nuclei; full symbols = particle (magic $+1$), open symbols = hole (magic $-1$). Small symbols: all other odd-$A$ nuclei with measured ground-state $\mu$ (298 odd-$Z$, 319 odd-$N$; slightly spread horizontally for visibility; moments of the $E=0$ level only, entries belonging to isomers removed). The colour gives $j=\ell\pm\frac12$, determined from the measured $I^\pi$ ($\pi=(-1)^\ell$). Data: IAEA LiveChart of Nuclides, compiling N.~J.~Stone, IAEA report INDC(NDS)-0794 (2019) and At.\ Data Nucl.\ Data Tables \textbf{90} (2005) 75.}
     \label{fig:schmidt}
 \end{figure}
 
@@ -1277,15 +1278,16 @@ The same interaction, without any change of its parameters, can be applied to mo
 \end{figure}
 
 \subsection{Schematic interaction: \texorpdfstring{$\delta$}{delta}-force}
-Some schematic interactions can provide a useful insight into the many-body problem. Let us assume
+Though the effective interaction is in general complicated, it may be useful to consider simple schematic interactions, which can provide insight into specific aspects of the many-body problem. On of the simplest is the $\delta$-force, which is a contact interaction with zero range. It can provide a simple model for the pairing interaction, which is, as we have already seen, is responsible for pairing correlations in nuclei. 
+Let us assume the simplest form of a $\delta$-force, which is attractive and spin-independent:
 \[
 V(\vec r_1,\vec r_2)=-V_0\,\delta(\vec r_1-\vec r_2).
 \]
-For simplicity we do not consider spin and assume a single spherical $\ell$-shell $\ket{n\ell m}$, $\vec L=\vec\ell_1+\vec\ell_2$:
+Lets's assume that 2 nucleons of the same kind occupy a single spherical $\ell$-shell $\ket{n\ell m}$. We can construct 2-particle wave functions with total angular momentum $\vec L=\vec\ell_1+\vec\ell_2$:
 \[
-\Psi_{\ell^2,LM}=R_{n\ell}(r_1)R_{n\ell}(r_2)\sum_{m,m'}\big(\ell m\,\ell m'\big|LM\big)\,Y_{\ell m}(\vartheta_1,\varphi_1)\,Y_{\ell m'}(\vartheta_2,\varphi_2),
-\qquad E=E_0+\Delta E,
+\Psi_{\ell^2,LM}=R_{n\ell}(r_1)R_{n\ell}(r_2)\sum_{m,m'}\big(\ell m\,\ell m'\big|LM\big)\,Y_{\ell m}(\vartheta_1,\varphi_1)\,Y_{\ell m'}(\vartheta_2,\varphi_2).
 \]
+The energy $\qquad E=E_0+\Delta E$, of the $\ell^2$ configuration due to the $\delta$-force is given by the diagonal matrix element
 \[
 \Delta E=\braket{\ell^2,LM|-V_0\,\delta(\vec r_1-\vec r_2)|\ell^2,LM}
 \]
@@ -1361,13 +1363,8 @@ $L$ & $g$ shell, $\ell=4$ & $h$ shell, $\ell=5$\\ \hline
 10 & --- & 0.0164
 \end{tabular}
 \end{center}
-The $L=0$ state is strongly favoured (lowered), the other states are shifted much less. The $\delta$ interaction is a simple effective force describing \textbf{pairing} in nuclei.
+The $L=0$ state is strongly favoured (lowered), the other states are shifted much less. The $\delta$ interaction is a simple effective force describing \textbf{pairing} in nuclei. Physically, the $\delta$ force acts only when the two nucleons are at the same place, and the spatial overlap of the two nucleons is largest in the $L=0$ state, where they move in time-reversed orbits.
 
-%--- expanded text ---
-Physically, the $\delta$ force acts only when the two nucleons are at the same place, and the spatial overlap of the two nucleons is largest in the $L=0$ state, where they move in time-reversed orbits. A qualitatively identical picture is obtained when spin is included, i.e.\ for a $j^2$ configuration: the $J=0$ state is lowered strongly, and the states $J=2,4,\dots,2j-1$ are compressed close to the unperturbed energy.
-
-
-\paragraph{Including spin: two identical nucleons in the same orbit $j$.}
 The same calculation can be repeated for two identical nucleons in the orbit $\ket{n\ell jm}$ coupled to $\ket{j^2;JM}$ (antisymmetric, so that only even $J=0,2,\dots,2j-1$ are allowed, see above). Only the spin-singlet ($S=0$) part of the wave function contributes, since for identical nucleons the $S=1$ part is spatially antisymmetric and vanishes at $\vec r_1=\vec r_2$. The result is (A.~de-Shalit, I.~Talmi, \emph{Nuclear Shell Theory}, 1963)
 \[
 \boxed{\Delta E(j^2,J)=\frac{(2j+1)^2}{2}\,F_0\begin{pmatrix}j&j&J\\\frac12&-\frac12&0\end{pmatrix}^2},\qquad J\ \text{even},
@@ -1398,8 +1395,7 @@ $E_x$ (exp.) [MeV] & 0 & 1.18 & 1.43 & 1.47 & 1.56
 \end{center}
 i.e.\ a large gap between the $0^+$ ground state and the compressed $2^+,4^+,6^+,8^+$ states, in agreement with the experimental spectrum; the pairing energy of the ground state is $G\Omega\approx1.6$~MeV.
 
-\subsection{Pairing}
-There are many experimental observables indicating that pairing of nucleons with opposite spins occurs in nuclei:
+The situation with more than 2 nucleons in the same orbit is more complicated, because the $J=0$ pair can be coupled to the remaining nucleons in different ways. The pairing energy of the ground state is still approximately $G\Omega$, but the excited states are not simply given by the $J>0$ states of the $j^2$ configuration. Nevertheless, there are many experimental observables indicating that pairing of nucleons with opposite spins occurs in nuclei:
 \begin{itemize}
 \item odd-even staggering of separation energies (if there is a pair of nucleons, this leads to an extra binding energy compared to an unpaired system);
 \item spins of all even-even nuclei in the ground state are 0;
@@ -1531,8 +1527,8 @@ The quantity to be calculated is the matrix element
 \]
 For the nuclear density and current
 \[
-\rho(\vec r)=\sum_{j=1}^Ae_j\,\delta(\vec r-\vec r_j),\qquad
-\vec j(\vec r)=\sum_{j=1}^A\frac{e_j}{m_j}\,\delta(\vec r-\vec r_j)\,\vec p_j ,
+\rho_n(\vec r)=\sum_{j=1}^Ae_j\,\delta(\vec r-\vec r_j),\qquad
+\vec j_n(\vec r)=\sum_{j=1}^A\frac{e_j}{m_j}\,\delta(\vec r-\vec r_j)\,\vec p_j ,
 \]
 so that, using the Taylor expansion of the plane wave $e^{i\vec k\cdot\vec r}\approx1+i\vec k\cdot\vec r+\dots$ ($kr\ll1$),
 \[
@@ -1553,7 +1549,7 @@ so that, using the Taylor expansion of the plane wave $e^{i\vec k\cdot\vec r}\ap
 \]
 
 %--- expanded text ---
-In this lowest order, the photon wavelength is much larger than the nucleus, so the electric field can be considered uniform over the nuclear volume, and the nucleus couples to it through its electric dipole moment. Only protons contribute. (When the centre-of-mass motion is removed properly, the $E1$ operator acquires effective charges $e_p=Ne/A$ for protons and $e_n=-Ze/A$ for neutrons.)
+In this lowest order, the photon wavelength is much larger than the nucleus, so the electric field can be considered uniform over the nuclear volume, and the nucleus couples to it through its electric dipole moment, leading to electric dipole transitions (E1). Only protons contribute. (When the centre-of-mass motion is removed properly, the $E1$ operator acquires effective charges $e_p=Ne/A$ for protons and $e_n=-Ze/A$ for neutrons.)
 
 
 \paragraph{The second term:}
@@ -1630,7 +1626,8 @@ $\Rightarrow$ conservation of angular momentum and parity.
 Each further order of the expansion of $e^{i\vec k\cdot\vec r}$ brings an additional factor $kr\ll1$ and higher multipoles. Note that the magnetic dipole term appears in the same order as the electric quadrupole one; in general, an $M\lambda$ transition is of the same order in $kR$ as an $E(\lambda+1)$ transition. A systematic treatment is based on the multipole expansion of the electromagnetic field, which we summarize in the following.
 
 
-\subsection{Transition rates and reduced transition probabilities}
+\paragraph{Transition rates and reduced transition probabilities}
+\par
 For absorption of a photon with wave vector $\vec k$ and polarisation $\tau$
 \[
 w_{i\to f}(\vec k,\tau)=\frac{2\pi}{\hbar}\,\delta(E_f-E_i-\hbar\omega)\,\big|\braket{f|\op B|i}\big|^2 ,
@@ -1639,9 +1636,9 @@ and the cross section is
 \[
 \sigma(\hbar\omega,i\to f)=\frac12\sum_{\tau=\pm1}\sigma(\vec k,\tau,i\to f),
 \qquad
-\sigma(\vec k,\tau,i\to f)=\frac{w_{i\to f}(\vec k,\tau)}{\vec j_K},
+\sigma(\vec k,\tau,i\to f)=\frac{w_{i\to f}(\vec k,\tau)}{\vec j_k},
 \]
-where $\vec j_K$ is the flux of incoming photons.
+where $\vec j_k$ is the flux of incoming photons.
 In the case of emission
 \[
 w_{i\to f}(\vec k,\tau)=\frac{2\pi}{\hbar}\,\delta(E_f-E_i+\hbar\omega)\,\big|\braket{f|\op B^\dagger|i}\big|^2 .
@@ -1736,12 +1733,13 @@ $3^-\to0^+$ & $E3$ & electric octupole\\
 $2^+\to1^+$ & $E2$, $M1$, $M3$ & mixture, $1\le\lambda\le3$\\
 $3^-\to2^+$ & $E1$, $E3$, $E5$, $M2$, $M4$ & mixture, $1\le\lambda\le5$
 \end{tabular}
+\end{center}
+%using $(-1)^\lambda=\pi_i\pi_f$ for electric and $(-1)^{\lambda+1}=\pi_i\pi_f$ for magnetic transitions.
 
 %--- expanded text ---
 For a given pair of states, usually the lowest allowed multipole dominates. An important exception is the mixture of $M1$ and $E2$, which often have comparable rates, since the $E2$ transitions in nuclei are frequently enhanced by collective effects (see Sec.~\ref{sec:coll}).
 
-\end{center}
-using $(-1)^\lambda=\pi_i\pi_f$ for electric and $(-1)^{\lambda+1}=\pi_i\pi_f$ for magnetic transitions.
+
 
 In the long-wave limit, the contributions from higher multipoles are significantly suppressed. This leads to the existence of \textbf{isomeric states}. E.g.\ the odd-odd ${}^{180}_{\ 73}$Ta has a $1^+$ ground state which decays via $\beta^-$ (to ${}^{180}_{\ 74}$W) and EC (to ${}^{180}_{\ 72}$Hf) with $T_{1/2}\approx8$~h, while the metastable ${}^{180m}$Ta ($9^-$ state at 77.2~keV, above a $2^+$ state at 39.5~keV) has $T_{1/2}>7\cdot10^{15}$~y!!!
 \begin{center}
@@ -1765,8 +1763,9 @@ The electromagnetic reduced probabilities can be expressed in units
 \]
 
 \subsection{Single-particle estimates}
-It is useful to make a ``single-particle'' estimate for $B(X\lambda)$. With
-$\braket{\sigma,\vec r|n\ell jm}=R_{n\ell}(r)\big[Y_\ell\,\chi^{1/2}\big]^j_m$,
+For comparison of strenght of transitions in different nuclei, it is useful to introduce a "single-particle" estimates of the reduced transition probabilities. The idea is that the transition is caused by a single nucleon, while the other nucleons are spectators, and therefore the transition strength can be estimated from a single-particle wave function. In the shell model, the single-particle states are labelled by $n\ell jm$, and the wave function is
+$\braket{\sigma,\vec r|n\ell jm}=R_{n\ell}(r)\big[Y_\ell\,\chi^{1/2}\big]^j_m$.
+Let's assume electric transitions, then the transition operator is $\op{\mathcal M}^E_{\lambda\mu}= e r^\lambda Y_{\lambda\mu}(\hat r)$. The matrix element between two single-particle states is
 \[
 \braket{n_f\ell_fj_fm_f|\op{\mathcal M}^E_{\lambda\mu}|n_i\ell_ij_im_i}
 =e\int_0^\infty r^{2+\lambda}R_{n_f\ell_f}R_{n_i\ell_i}\,\ud r\;\braket{\ell_fj_fm_f|Y_{\lambda\mu}|\ell_ij_im_i},
@@ -1844,6 +1843,53 @@ The condition $kR\ll1$ means that the wavelength is much larger than the nucleus
 k=\frac\omega c=\frac{2\pi}{\lambda_\gamma},\qquad \lambda_\gamma=\frac{2\pi\hbar c}{\hbar\omega}=\frac{2\pi\cdot197\ \text{MeV fm}}{E_\gamma},
 \qquad 1\ \text{MeV}\ \to\ 1238\ \text{fm}.
 \]
+
+\paragraph{Numerical values and the hierarchy of multipolarities.} Inserting the Weisskopf units into the transition rate,
+\[
+T(X\lambda)=\frac{8\pi(\lambda+1)}{\lambda\big[(2\lambda+1)!!\big]^2}\,\frac1\hbar\Big(\frac{E_\gamma}{\hbar c}\Big)^{2\lambda+1}B(X\lambda),
+\qquad T_{1/2}=\frac{\ln2}{T},
+\]
+gives for a transition of 1~W.u.\ ($E_\gamma$ in MeV, $T$ in s$^{-1}$; $e^2=1.44$~MeV\,fm, $\mu_N^2=e^2(\hbar c/2m_pc^2)^2=0.0159$~MeV\,fm$^3$)
+\begin{center}
+\begin{tabular}{l l @{\qquad} l l}
+$E1$ & $T=1.0\cdot10^{14}\,A^{2/3}E_\gamma^3$ & $M1$ & $T=3.2\cdot10^{13}\,E_\gamma^3$\\
+$E2$ & $T=7.3\cdot10^{7}\,A^{4/3}E_\gamma^5$ & $M2$ & $T=2.2\cdot10^{7}\,A^{2/3}E_\gamma^5$\\
+$E3$ & $T=34\,A^{2}E_\gamma^7$ & $M3$ & $T=10\,A^{4/3}E_\gamma^7$\\
+$E4$ & $T=1.1\cdot10^{-5}\,A^{8/3}E_\gamma^9$ & $M4$ & $T=3.3\cdot10^{-6}\,A^{2}E_\gamma^9$\\
+$E5$ & $T=2.4\cdot10^{-12}\,A^{10/3}E_\gamma^{11}$ & $M5$ & $T=7.4\cdot10^{-13}\,A^{8/3}E_\gamma^{11}$
+\end{tabular}
+\end{center}
+(Older textbooks quote magnetic coefficients larger by a factor $\approx1.8$, using a different normalisation of $B(M\lambda)_W$; the values above correspond to $B(M\lambda)_W$ defined above, as used in ENSDF.)
+For $A=100$ and $E_\gamma=1$~MeV the partial half-lives are
+\begin{center}
+\begin{tabular}{l c c c c c}
+& $\lambda=1$ & $\lambda=2$ & $\lambda=3$ & $\lambda=4$ & $\lambda=5$\\ \hline
+$E\lambda$ & $3\cdot10^{-16}$~s & $2\cdot10^{-11}$~s & $2\cdot10^{-6}$~s & $0.3$~s & $17$~h\\
+$M\lambda$ & $2\cdot10^{-14}$~s & $1.4\cdot10^{-9}$~s & $1.4\cdot10^{-4}$~s & $21$~s & $51$~d
+\end{tabular}
+\end{center}
+i.e.\ each additional unit of $\lambda$ slows the transition down by a factor $\sim(kR)^{-2}\approx10^4$--$10^5$, and a magnetic transition is $\approx10^2$ times slower than the electric one of the same multipolarity. For low energies the differences are even larger: at $E_\gamma=100$~keV an $M4$ transition takes $\approx2\cdot10^{10}$~s $\approx700$~years (for 1~W.u.). This is the origin of long-lived \textbf{isomers}: low-energy transitions requiring a large change of spin (e.g.\ $11/2^-\to3/2^+$, $M4$, in ${}^{137}$Ba, ${}^{117}$Sn, ${}^{119}$Sn, \dots).
+
+Fig.~\ref{fig:weisskopf} shows the Weisskopf estimates together with experimental partial $\gamma$ half-lives of transitions with a single (pure) multipolarity. These are obtained from the measured half-life of the initial level, $T_{1/2}(\gamma_k)=T_{1/2}(\text{level})\sum_iI_i(1+\alpha_i)/I_k$, where $I_i$ are the relative $\gamma$ intensities of all transitions from the level and $\alpha_i$ the internal-conversion coefficients. The measured strengths in Weisskopf units, $B(X\lambda)_{\rm exp}=T_{1/2}^W/T_{1/2}^{\rm exp}$, are shown in Fig.~\ref{fig:bwu}. We can see that
+\begin{itemize}
+\item the hierarchy of multipolarities is clearly confirmed: the experimental half-lives of different $X\lambda$ are separated by orders of magnitude, as predicted;
+\item $E1$ transitions are strongly hindered, typically $10^{-6}$--$10^{-3}$~W.u.: the $E1$ strength is concentrated in the giant dipole resonance at $E\approx15$~MeV, and low-lying $E1$ transitions are suppressed;
+\item $E2$ transitions are often \emph{enhanced}, $10$--$500$~W.u., in particular in deformed (rotational) and vibrational nuclei --- a signature of \textbf{collective} motion of many nucleons (see the following sections);
+\item $M1$ transitions are typically $10^{-3}$--$1$~W.u.;
+\item the high multipolarities ($M4$, $E4$, $E5$, partly $E3$) are close to 1~W.u.: such transitions are of single-particle character, the Weisskopf estimate works well (within a factor of a few) for them.
+\end{itemize}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{weisskopf_halflives.png}
+    \caption{Weisskopf estimates of partial $\gamma$ half-lives $T_{1/2}=\ln2/T(X\lambda)$ for electric (left) and magnetic (right) transitions with $\lambda=1,\dots,5$, for $A=100$ (lines) and $A=20$--$240$ (shaded bands). Points: experimental partial half-lives of pure $E1$--$E5$, $M1$--$M4$ transitions from particle-bound levels with measured half-lives (4334 transitions in stable and long-lived nuclides, colour as the corresponding line). Data: ENSDF, via the IAEA LiveChart of Nuclides (nds.iaea.org/livechart).}
+    \label{fig:weisskopf}
+\end{figure}
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\linewidth]{bwu_distribution.png}
+    \caption{Experimental reduced transition strengths $B(X\lambda)$ in Weisskopf units for the transitions of Fig.~\ref{fig:weisskopf}; black bars --- median, numbers --- number of transitions. Dashed line: 1~W.u.}
+    \label{fig:bwu}
+\end{figure}
 
 \paragraph{Note:} $E0$ via emission of a single photon is forbidden, because the spin of the photon is 1. However, e.g.\ a $0^+\to0^+$ transition can occur via internal conversion ($K$, $L$, $M$, \dots\ electrons).
 

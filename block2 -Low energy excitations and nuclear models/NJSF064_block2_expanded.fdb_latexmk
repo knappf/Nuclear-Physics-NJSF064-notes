@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1795552204.55205 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1795552232.82298 0
+["pdflatex"] 1795963821.91636 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1795963846.19943 0
   "/etc/texmf/web2c/texmf.cnf" 1756997797.69912 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
@@ -205,17 +205,19 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1756998533.77461 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1756998579 8214474 c258e9409c82f9998d352d6cdb6a9883 ""
-  "NJSF064_block2_expanded.aux" 1795552231.67052 16735 c9ca9f99d8535b2c571e80f03e3713d5 "pdflatex"
-  "NJSF064_block2_expanded.out" 1795552231.67452 6429 8af5b9a619041a7ad596c2c2db0d3a9e "pdflatex"
-  "NJSF064_block2_expanded.tex" 1795552177.5298 162868 f5c2e553f2fadf9792a994747bd2af9d ""
+  "NJSF064_block2_expanded.aux" 1795963845.51639 18937 b5684a84e5027bba871312933c8bb3c7 "pdflatex"
+  "NJSF064_block2_expanded.out" 1795963845.52042 5998 1bfaebb0172b8eb37743dc76fa0343af "pdflatex"
+  "NJSF064_block2_expanded.tex" 1795963820.51918 169531 809c471ee6a28a0fc2883562555fcfd5 ""
+  "bwu_distribution.png" 1795963687.5111 161125 8337edaf0d07f5f36955f92ad0e812a3 ""
   "density_profiles.png" 1795463914.37469 239619 f9ad6ea5dafae72b2752748a0c3aa072 ""
   "e2plus.png" 1795104206.04985 233512 7a5d33031a52c105de4d063c6c0aed3e ""
   "oxygen_usd.png" 1795550485.94594 153002 56b7c198a23175c4f3cb2848975ad3de ""
   "radial_wf.png" 1795462111.43465 345339 b1f91fbd3288e50e961c29e9d5694cb7 ""
   "s2n_s2p.png" 1795104206.04185 584326 5bf7232d4d5af947ecddeedc2b40db68 ""
-  "schmidt_lines.png" 1795527946.8059 114346 3bb7a707eb468e3ebb0844004937e615 ""
+  "schmidt_lines.png" 1795601723.73398 162967 8eae1fcb74a2b83fee7b1e2c75506d95 ""
   "sp_evolution_A.png" 1795532953.72678 796827 77c62d4bda29f97c11001adc2247cb55 ""
   "sp_spectra.png" 1795423319.62373 198132 466b7faffed72b2fd6dd5dbf78197f02 ""
+  "weisskopf_halflives.png" 1795963687.5109 418078 4a90a022e49e55d666d0219ca60a85af ""
   (generated)
   "NJSF064_block2_expanded.aux"
   "NJSF064_block2_expanded.log"
