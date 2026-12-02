@@ -49,11 +49,9 @@
 
 The atomic nucleus is a system of $A$ strongly interacting fermions. Apart from the lightest nuclei, the many-body Schr\"odinger equation cannot be solved exactly, and the nuclear interaction itself is known only approximately (see Block~1). Our understanding of nuclear structure is therefore based on \emph{models}, which select the degrees of freedom relevant for a given class of phenomena. In this block we discuss two complementary pictures: the \emph{shell model}, in which nucleons move independently in a common potential, and \emph{collective models}, in which the nucleus is described by a few macroscopic variables (shape, orientation) in analogy with a liquid drop. Low-energy excitations, and the electromagnetic transitions between them, serve as the main experimental test of both pictures.
 
-
 %=====================================================================
 \section{Shell model of the nucleus}
 %=====================================================================
-
 
 \subsection{Experimental evidence for a mean field}
 
@@ -1860,19 +1858,21 @@ $E5$ & $T=2.4\cdot10^{-12}\,A^{10/3}E_\gamma^{11}$ & $M5$ & $T=7.4\cdot10^{-13}\
 \end{tabular}
 \end{center}
 (Older textbooks quote magnetic coefficients larger by a factor $\approx1.8$, using a different normalisation of $B(M\lambda)_W$; the values above correspond to $B(M\lambda)_W$ defined above, as used in ENSDF.)
-For $A=100$ and $E_\gamma=1$~MeV the partial half-lives are
+For $A=100$ and $E_\gamma=1$~MeV the partial decay probabilities and the corresponding half-lives are
 \begin{center}
 \begin{tabular}{l c c c c c}
 & $\lambda=1$ & $\lambda=2$ & $\lambda=3$ & $\lambda=4$ & $\lambda=5$\\ \hline
-$E\lambda$ & $3\cdot10^{-16}$~s & $2\cdot10^{-11}$~s & $2\cdot10^{-6}$~s & $0.3$~s & $17$~h\\
-$M\lambda$ & $2\cdot10^{-14}$~s & $1.4\cdot10^{-9}$~s & $1.4\cdot10^{-4}$~s & $21$~s & $51$~d
+$T(E\lambda)$ [s$^{-1}$] & $2.2\cdot10^{15}$ & $3.4\cdot10^{10}$ & $3.4\cdot10^{5}$ & $2.3$ & $1.1\cdot10^{-5}$\\
+$T_{1/2}(E\lambda)$ & $3\cdot10^{-16}$~s & $2\cdot10^{-11}$~s & $2\cdot10^{-6}$~s & $0.3$~s & $17$~h\\ \hline
+$T(M\lambda)$ [s$^{-1}$] & $3.1\cdot10^{13}$ & $4.8\cdot10^{8}$ & $4.8\cdot10^{3}$ & $0.033$ & $1.6\cdot10^{-7}$\\
+$T_{1/2}(M\lambda)$ & $2\cdot10^{-14}$~s & $1.4\cdot10^{-9}$~s & $1.4\cdot10^{-4}$~s & $21$~s & $51$~d
 \end{tabular}
 \end{center}
 i.e.\ each additional unit of $\lambda$ slows the transition down by a factor $\sim(kR)^{-2}\approx10^4$--$10^5$, and a magnetic transition is $\approx10^2$ times slower than the electric one of the same multipolarity. For low energies the differences are even larger: at $E_\gamma=100$~keV an $M4$ transition takes $\approx2\cdot10^{10}$~s $\approx700$~years (for 1~W.u.). This is the origin of long-lived \textbf{isomers}: low-energy transitions requiring a large change of spin (e.g.\ $11/2^-\to3/2^+$, $M4$, in ${}^{137}$Ba, ${}^{117}$Sn, ${}^{119}$Sn, \dots).
 
-Fig.~\ref{fig:weisskopf} shows the Weisskopf estimates together with experimental partial $\gamma$ half-lives of transitions with a single (pure) multipolarity. These are obtained from the measured half-life of the initial level, $T_{1/2}(\gamma_k)=T_{1/2}(\text{level})\sum_iI_i(1+\alpha_i)/I_k$, where $I_i$ are the relative $\gamma$ intensities of all transitions from the level and $\alpha_i$ the internal-conversion coefficients. The measured strengths in Weisskopf units, $B(X\lambda)_{\rm exp}=T_{1/2}^W/T_{1/2}^{\rm exp}$, are shown in Fig.~\ref{fig:bwu}. We can see that
+Fig.~\ref{fig:weisskopf} compares the Weisskopf estimates of the partial decay probabilities $T(E\lambda)$ and $T(M\lambda)$ in one plot with experimental values for transitions with a single (pure) multipolarity. These are obtained from the measured half-life of the initial level, $T(\gamma_k)=\ln2/T_{1/2}(\gamma_k)$ with the partial half-life $T_{1/2}(\gamma_k)=T_{1/2}(\text{level})\sum_iI_i(1+\alpha_i)/I_k$, where $I_i$ are the relative $\gamma$ intensities of all transitions from the level and $\alpha_i$ the internal-conversion coefficients. The measured strengths in Weisskopf units, $B(X\lambda)_{\rm exp}=T_{1/2}^W/T_{1/2}^{\rm exp}$, are shown in Fig.~\ref{fig:bwu}. We can see that
 \begin{itemize}
-\item the hierarchy of multipolarities is clearly confirmed: the experimental half-lives of different $X\lambda$ are separated by orders of magnitude, as predicted;
+\item the hierarchy of multipolarities is clearly confirmed: the experimental decay probabilities of different $X\lambda$ are separated by orders of magnitude, as predicted, with $M\lambda$ about two orders of magnitude below $E\lambda$;
 \item $E1$ transitions are strongly hindered, typically $10^{-6}$--$10^{-3}$~W.u.: the $E1$ strength is concentrated in the giant dipole resonance at $E\approx15$~MeV, and low-lying $E1$ transitions are suppressed;
 \item $E2$ transitions are often \emph{enhanced}, $10$--$500$~W.u., in particular in deformed (rotational) and vibrational nuclei --- a signature of \textbf{collective} motion of many nucleons (see the following sections);
 \item $M1$ transitions are typically $10^{-3}$--$1$~W.u.;
@@ -1880,8 +1880,8 @@ Fig.~\ref{fig:weisskopf} shows the Weisskopf estimates together with experimenta
 \end{itemize}
 \begin{figure}[htbp]
     \centering
-    \includegraphics[width=\linewidth]{weisskopf_halflives.png}
-    \caption{Weisskopf estimates of partial $\gamma$ half-lives $T_{1/2}=\ln2/T(X\lambda)$ for electric (left) and magnetic (right) transitions with $\lambda=1,\dots,5$, for $A=100$ (lines) and $A=20$--$240$ (shaded bands). Points: experimental partial half-lives of pure $E1$--$E5$, $M1$--$M4$ transitions from particle-bound levels with measured half-lives (4334 transitions in stable and long-lived nuclides, colour as the corresponding line). Data: ENSDF, via the IAEA LiveChart of Nuclides (nds.iaea.org/livechart).}
+    \includegraphics[width=0.92\linewidth]{weisskopf_rates.png}
+    \caption{Weisskopf estimates of partial $\gamma$ decay probabilities $T(X\lambda)$ for electric (solid lines) and magnetic (dashed lines) transitions with $\lambda=1,\dots,5$, for $A=100$; shaded bands: $A=20$--$240$. Dotted lines mark the corresponding half-lives $T_{1/2}=\ln2/T$. Points: experimental partial decay probabilities (full circles $E\lambda$, open diamonds $M\lambda$) of pure $E1$--$E5$, $M1$--$M4$ transitions from particle-bound levels with measured half-lives (4334 transitions in stable and long-lived nuclides, colour as the corresponding line). Data: ENSDF, via the IAEA LiveChart of Nuclides (nds.iaea.org/livechart).}
     \label{fig:weisskopf}
 \end{figure}
 \begin{figure}[htbp]
@@ -1893,6 +1893,8 @@ Fig.~\ref{fig:weisskopf} shows the Weisskopf estimates together with experimenta
 
 \paragraph{Note:} $E0$ via emission of a single photon is forbidden, because the spin of the photon is 1. However, e.g.\ a $0^+\to0^+$ transition can occur via internal conversion ($K$, $L$, $M$, \dots\ electrons).
 
+
+\newpage
 %=====================================================================
 \section{Collective states in nuclei (vibrational and rotational degrees of freedom)}
 
@@ -1901,12 +1903,40 @@ Fig.~\ref{fig:weisskopf} shows the Weisskopf estimates together with experimenta
 
 %=====================================================================
 
-%--- expanded text ---
-The spectra of many even-even nuclei away from closed shells show very regular patterns: the first excited state is a $2^+$ state at a low energy, the $E2$ transitions between the low-lying states are strongly enhanced (tens to hundreds of Weisskopf units), the static quadrupole moments are large, and the ratio $E_{4^+_1}/E_{2^+_1}$ takes values close to $2$ (near closed shells) or to $3.33$ (in the middle of shells). Such features cannot be explained by the motion of a few valence nucleons; they indicate a coherent motion of many nucleons, reminiscent of vibrations and rotations of molecules or of a liquid drop.
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.75\linewidth]{e2plus_3d.png}
+    \caption{Excitation energy of the first $2^+$ state of even-even nuclei over the $(N,Z)$ plane (logarithmic vertical scale). The semi-transparent surface connects neighbouring even-even nuclei with the same $Z$ or the same $N$; coloured lines: selected isotopic chains, labelled above their maximum. Floor: contour map of the same surface (contours at $0.05$, $0.1$, $0.2$, $0.5$, $1$, $2$, $5$~MeV); red lines: magic numbers $N$ and $Z$. Data: ENSDF, via the IAEA LiveChart of Nuclides.}
+    \label{fig:E2plus3d}
+\end{figure}
 
-In collective models we significantly reduce the number of degrees of freedom by the use of collective coordinates describing special types of excitations. Typical examples are vibrations (of the surface) and collective rotations.
 
-One option for introducing collective coordinates is related to the liquid-drop picture of the nucleus. The distance of the surface from the centre can be parametrized as
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.62\linewidth]{be2_chains.png}
+    \caption{Measured $B(E2;2^+_1\to0^+_1)$ in Weisskopf units for even-even nuclei, as a function of $N$ (top), $Z$ (middle) and $A$ (bottom). Grey points: all 404 nuclei with known $B(E2)$; lines: selected isotopic chains (top, bottom) and isotonic chains (middle), dotted where data are missing. Dashed lines: magic numbers (top, middle) and doubly magic nuclei (bottom). Data: ENSDF, via the IAEA LiveChart of Nuclides (nds.iaea.org/livechart).}
+    \label{fig:BE2sys}
+\end{figure}
+
+
+
+
+\paragraph{Experimental systematics of quadrupole transitions.} 
+The textbook example of experimental signature of nuclear ollective motion is the systematics of $E2$ transition from the first $2^+$ state to the ground state of even-even nuclei (Fig.~\ref{fig:BE2sys}); note $B(E2;0^+_1\to2^+_1)=5\,B(E2;2^+_1\to0^+_1)$). Near closed shells $B(E2)$ is only a few W.u.\ ($2.2$~W.u.\ in $^{40}$Ca, $8.4$~W.u.\ in $^{208}$Pb), comparable with the single-particle estimate. Along semi-magic chains (Sn, the $N=50$ and $N=82$ isotones) it stays at $\approx10$~W.u. With increasing number of valence protons and neutrons the strength grows: $20$--$60$~W.u.\ in so called vibrational nuclei (Cd, Xe, Ba near $N=82$), and it saturates at $150$--$300$~W.u.\ in the middle of the shells, in the deformed rare earths (Er) and actinides (Th, U), which, as we will see, are examples of deformed nuclei, behaving as quantum rotors. The change from spherical to deformed can be abrupt: in Zr, $B(E2)$ jumps from $3$~W.u.\ at $N=58$ to $77$~W.u.\ at $N=60$, and in Sm from $31$~W.u.\ at $N=86$ to $145$~W.u.\ at $N=90$. A strength of hundreds of W.u.\ means that many nucleons move coherently in the transition. Large $B(E2)$s are correlated with low values of $E(2^+_1)$ (compare Fig.~\ref{fig:E2plus3d}).
+
+
+
+The observed behaviour, should be, in priciple, contained in the shell model picture, if we take into account the residual interactions between all relevant nucleons. However, the shell model calculations for such nuclei are very complicated and numerically demanding. Even if we are able to perform them, the results are not very transparent and do not provide a simple physical picture of the observed regularities.
+
+On the other hand, the picture of the nucleus as a liquid drop, which can vibrate and rotate, provides a simple and intuitive explanation of the observed features. This is the basis of the collective models of the nucleus, which describe the low-lying states in terms of collective degrees of freedom, such as vibrations and rotations of the nuclear shape. The collective models are not in contradiction with the shell model, but they provide a complementary description of the nuclear structure.
+
+
+
+
+
+\subsection{Collective coordinates and deformation parameters}
+
+In collective models we significantly reduce the number of degrees of freedom by the use of collective coordinates describing special types of excitations. One way for introducing collective coordinates is to model the nucleus as a deformed liquid drop.Then, the distance of the surface from the centre can be parametrized as
 \[
 R(\vartheta,\varphi,t)=R_0\Big[1+\sum_{\lambda\mu}\alpha^*_{\lambda\mu}(t)\,Y_{\lambda\mu}(\vartheta,\varphi)\Big],
 \]
@@ -1921,11 +1951,17 @@ We require $R\overset{!}{=}R^*$:
 %--- expanded text ---
 Thus, for each multipolarity $\lambda$, the complex coordinates $\alpha_{\lambda\mu}$ represent $2\lambda+1$ real independent parameters.
 
-
-\subsection{Transformation properties of \texorpdfstring{$\alpha_{\lambda\mu}$}{alpha}}
 Let us assume 2 coordinate frames: $x,y,z$ $\to$ laboratory, $x',y',z'$ $\to$ rotated.
 \begin{center}
 \begin{tikzpicture}[scale=1.0]
+% generally deformed drop (cross-section): R = R0[1 + b2 P2 + b3 P3 + b4 P4 + non-axial term], fixed to x',y',z'
+\begin{scope}[rotate=-30,
+  declare function={cc(\t)=cos(\t);
+    rr(\t)=1.0*(1+0.30*(3*cc(\t)^2-1)/2+0.16*(5*cc(\t)^3-3*cc(\t))/2
+      +0.10*(35*cc(\t)^4-30*cc(\t)^2+3)/8+0.06*sin(\t)*(5*cc(\t)^2-1));}]
+\shade[ball color=blue!12,opacity=0.85] plot[domain=0:360,samples=181,smooth cycle,variable=\t] ({rr(\t)*sin(\t)},{rr(\t)*cos(\t)});
+\draw[blue!50!black,thin] plot[domain=0:360,samples=181,smooth cycle,variable=\t] ({rr(\t)*sin(\t)},{rr(\t)*cos(\t)});
+\end{scope}
 \draw[->,thick] (0,0) -- (0,2.2) node[above]{$z$};
 \draw[->,thick] (0,0) -- (2.5,0) node[right]{$y$};
 \draw[->,thick] (0,0) -- (-1.3,-1.3) node[below left]{$x$};
@@ -1944,7 +1980,7 @@ where $\vartheta',\varphi'$ are the angles referred to the rotated system $x',y'
 \[
 Y_{\lambda\mu}(\vartheta',\varphi')=\sum_\nu D^\lambda_{\nu\mu}(\alpha,\beta,\gamma)\,Y_{\lambda\nu}(\vartheta,\varphi),
 \]
-with the Euler angles $(\alpha,\beta,\gamma)$ corresponding to the rotation $x,y,z\to x',y',z'$.
+with the Euler angles $(\alpha,\beta,\gamma)$ corresponding to the rotation $x,y,z\to x',y',z'$, where $D^\lambda_{\nu\mu}(\alpha,\beta,\gamma)$ are the Wigner $D$-functions.
 Invariance of $R$ under rotations, $R(\vartheta',\varphi',t)=R(\vartheta,\varphi,t)$, gives
 \[
 \sum_{\lambda\mu}\alpha'^*_{\lambda\mu}Y_{\lambda\mu}(\vartheta',\varphi')=\sum_{\lambda\mu}\alpha^*_{\lambda\mu}Y_{\lambda\mu}(\vartheta,\varphi),
@@ -1978,7 +2014,7 @@ Parity transformation $\op P$: $r\to r$, $\vartheta\to\pi-\vartheta$, $\varphi\t
 \Rightarrow\quad \alpha'_{\lambda\mu}=\op P\alpha_{\lambda\mu}\op P^{-1}=(-1)^\lambda\alpha_{\lambda\mu}.
 \]
 
-\subsection{Volume conservation and the lowest modes}
+\paragraph{Volume conservation and the lowest modes}
 For an incompressible liquid drop described by the function $R(\vartheta,\varphi)\equiv R(\Omega)$, the volume is
 \[
 V=\int\ud\Omega\int_0^{R(\Omega)}r^2\ud r=\frac13R_0^3\int\ud\Omega\Big(1+\sum_{\lambda\mu}\alpha^*_{\lambda\mu}Y_{\lambda\mu}\Big)^3
@@ -1997,7 +2033,7 @@ V=\frac{R_0^3}{3}\Big(4\pi+3\sqrt{4\pi}\,\alpha_{00}+3\sum_{\lambda\mu}\alpha^*_
 \[
 \Rightarrow\quad \alpha_{00}=-\frac{1}{\sqrt{4\pi}}\sum_{\lambda\mu}|\alpha_{\lambda\mu}|^2 .
 \]
-The lowest modes:
+The lowest modes (Fig.~\ref{fig:multipoles}):
 \begin{itemize}
 \item $\lambda=0$ --- monopole (compressional, ``breathing'' mode). In nuclei it exists at relatively high energies (40--50~MeV) due to the low compressibility of nuclear matter.
 \item $\lambda=1$ --- dipole. The centre of mass is
@@ -2019,20 +2055,16 @@ i.e.\ for small $\alpha$ the dipole mode corresponds to a translation of the CM.
 \item $\lambda=2$ --- quadrupole vibrations ($2^+$ low-lying states).
 \item $\lambda=3$ --- octupole vibrations ($3^-$ low-lying states).
 \end{itemize}
-\begin{center}
-\begin{tikzpicture}[scale=0.7]
-\draw (0,0) ellipse (0.9 and 0.6); \fill (0,0) circle (1.5pt); \draw[->] (0,0) -- (1.4,0);
-\node[below] at (0,-0.8) {$\lambda=1$};
-\draw (3.5,0) ellipse (0.45 and 0.9); \draw (5.5,0) ellipse (1.2 and 0.4);
-\node[below] at (4.5,-1.0) {$\lambda=2$};
-\draw[rounded corners=8pt] (7.5,-0.6) -- (8.5,1.0) -- (9.5,-0.6) -- cycle;
-\node[below] at (8.5,-0.8) {$\lambda=3$};
-\end{tikzpicture}
-\end{center}
+\begin{figure}[htb]
+\centering
+\includegraphics[width=0.95\linewidth]{multipoles_3d.png}
+\caption{The lowest multipole deformations $R=R_0\big[1+\alpha_{\lambda0}Y_{\lambda0}(\vartheta)\big]$ (axially symmetric, $\mu=0$). For $\lambda=1$ the surface to first order is the undeformed sphere shifted by $\sqrt{3/4\pi}\,R_0\alpha_{10}$ along $z$ (arrow: displacement of the centre of mass); $\lambda=2$: prolate ($\alpha_{20}>0$) and oblate ($\alpha_{20}<0$) spheroids; $\lambda=3$: reflection-asymmetric (pear) shape. Dashed circle: undeformed sphere of radius $R_0$.}
+\label{fig:multipoles}
+\end{figure}
 In nuclei, the quadrupole deformation plays a significant role and will be discussed in more detail.
 
-\subsection{Quadrupole deformation}
-For $\lambda=2$
+\subsection{Quadrupole deformations}
+For low-lying states most important are quadrupole deformations.Therefore we will restrict forthcoming discussion to $\lambda=2$. The nuclear surface is then described by
 \[
 R(\vartheta,\varphi)=R_0\Big(1+\sum_{\mu=0,\pm1,\pm2}\alpha^*_{2\mu}Y_{2\mu}(\vartheta,\varphi)\Big)
 \]
@@ -2184,16 +2216,15 @@ R_2=R(\vartheta{=}\tfrac\pi2,\varphi{=}\tfrac\pi2)=R_0\Big[1-\sqrt{\frac{5}{16\p
 R_3=R(\vartheta{=}0,\varphi)=R_0\Big[1+\sqrt{\frac{5}{16\pi}}\beta\cos\gamma\cdot2\Big]=R_0\Big[1+\sqrt{\frac{5}{4\pi}}\beta\cos\Big(\gamma-\frac{6\pi}{3}\Big)\Big].
 \]
 For $\beta>0$: $\gamma=0$ --- prolate (axially symmetric), $\gamma=\pi/3$ --- oblate (axially symmetric), $\gamma\neq0,\pi/3$ --- triaxial.
-\begin{center}
-\begin{tikzpicture}[scale=1.0]
-\draw[->] (0,0) -- (4,0) node[right]{$\beta$};
-\draw[->] (0,0) -- (60:4) ;
-\draw (1,0) arc (0:60:1); \node at (30:1.3) {$\pi/3$};
-\draw (4.6,-0.1) ellipse (0.3 and 0.55); \node[right] at (5.0,-0.1) {prolate ($\gamma=0$)};
-\draw (60:4.5) ellipse (0.55 and 0.2); \node[right] at ($(60:4.5)+(0.6,0)$) {oblate ($\gamma=\pi/3$)};
-\node at (2.6,1.0) {triaxial};
-\end{tikzpicture}
-\end{center}
+
+The shapes are illustrated in Fig.~\ref{fig:betagamma}, where each ellipsoid is drawn with the half-axes $R_1,R_2,R_3$ given above, at the point $(\beta\cos\gamma,\beta\sin\gamma)$. Along $\gamma=0$ the nucleus is elongated along $z'$, with $R_1=R_2<R_3$; along $\gamma=60^\circ$ it is flattened, with the shortest axis $R_2$ along $y'$ and $R_1=R_3$. In between all three half-axes differ, and the triaxiality is largest at $\gamma=30^\circ$, where $R_2<R_1<R_3$ with $R_1=R_0$ (to first order in $\beta$). It is sufficient to consider the sector $0\le\gamma\le60^\circ$: a change of $\gamma$ by a multiple of $120^\circ$ (or $\gamma\to-\gamma$) only relabels the intrinsic axes, so the other five sextants of the $(\beta,\gamma)$ plane contain the same shapes, merely oriented differently.
+\begin{figure}[htb]
+\centering
+\includegraphics[width=0.75\linewidth]{beta_gamma_shapes.png}
+\caption{Quadrupole shapes in the $(\beta,\gamma)$ plane: ellipsoids with half-axes $R_k=R_0\big[1+\sqrt{5/4\pi}\,\beta\cos(\gamma-2\pi k/3)\big]$ for $\beta=0.3$ and $0.6$. Short coloured bars mark the intrinsic axes $x'$ (red), $y'$ (green), $z'$ (blue); lines on the surfaces are the principal sections perpendicular to the axis of the same colour. All shapes are viewed from the same direction.}
+\label{fig:betagamma}
+\end{figure}
+
 To describe a general quadrupole deformation, we can parametrize it in terms of $\alpha_{2\mu}$, or $(\beta,\gamma)$ --- deformation parameters $+$ $(\vartheta_1,\vartheta_2,\vartheta_3)$ --- Euler angles.
 
 \paragraph{Note:} The definition of the variables $\alpha_{2\mu}$ can be generalized in the sense that $\alpha_{2\mu}$ can describe not only the parametrisation of the surface, but e.g.\ surfaces of constant densities, or components of the quadrupole tensor
@@ -2411,12 +2442,27 @@ The state with maximal projection is
 \]
 where $N_{\rm ph}$ is the phonon number. Spectrum:
 \begin{center}
-\begin{tikzpicture}[scale=0.8]
-\draw (0,0) -- (2,0) node[right]{$0^+$};
-\draw (0,1) -- (2,1) node[right]{$2^+$};
-\draw (0,2) -- (2,2) node[right]{$0^+,2^+,4^+$};
-\draw (0,3) -- (2,3) node[right]{$0^+,2^+,3^+,4^+,6^+$};
-\foreach \y in {0,1,2} \draw[<->] (-0.3,\y) -- (-0.3,\y+1) node[midway,left]{$\hbar\omega_2$};
+\begin{tikzpicture}[x=1cm,y=1.25cm,
+  lev/.style={line width=1.6pt},
+  jl/.style={above=-1pt,font=\small,text=black},
+  guide/.style={densely dotted,gray!60}]
+\colorlet{c0}{black!85}\colorlet{c1}{blue!65!black}\colorlet{c2}{green!45!black}\colorlet{c3}{violet!80!black}
+% harmonic quadrupole vibrator: E_N = hbar omega_2 (N + 5/2); members of a multiplet are degenerate
+\foreach \y in {0,1,2,3} \draw[guide] (-0.2,\y) -- (4.6,\y);
+% N = 0, 1
+\draw[lev,c0] (1.85,0) -- (2.55,0) node[jl,midway]{$0^+$};
+\draw[lev,c1] (1.85,1) -- (2.55,1) node[jl,midway]{$2^+$};
+% N = 2 triplet
+\foreach \j [count=\i from 0] in {0,2,4}
+  \draw[lev,c2] ({1.0+0.85*\i},2) -- ({1.7+0.85*\i},2) node[jl,midway]{$\j^+$};
+% N = 3 quintuplet
+\foreach \j [count=\i from 0] in {0,2,3,4,6}
+  \draw[lev,c3] ({0.15+0.85*\i},3) -- ({0.85+0.85*\i},3) node[jl,midway]{$\j^+$};
+% spacing
+\foreach \y in {0,1,2} \draw[<->,>=stealth,gray!70!black] (-0.55,\y) -- (-0.55,\y+1) node[midway,left,font=\small]{$\hbar\omega_2$};
+% phonon number, energy
+\foreach \y/\n/\e in {0/0/\tfrac52,1/1/\tfrac72,2/2/\tfrac92,3/3/\tfrac{11}2}
+  \node[right,font=\small] at (4.75,\y) {$N=\n$\qquad $E=\e\,\hbar\omega_2$};
 \end{tikzpicture}
 \end{center}
 
@@ -2424,7 +2470,16 @@ where $N_{\rm ph}$ is the phonon number. Spectrum:
 The harmonic vibrator therefore predicts $E_{4^+_1}/E_{2^+_1}=2$, and a triplet of states $0^+,2^+,4^+$ at twice the energy of the first $2^+$ state. Nuclei close to closed shells, e.g.\ some Cd isotopes, show approximately such a pattern, although the members of the two-phonon triplet are usually split due to anharmonic effects.
 
 
-\subsection{E2 transitions in the vibrational model}
+\paragraph{Example: the Cd isotopes.} 
+The even-even Cd isotopes ($Z=48$, two proton holes in the $Z=50$ shell) have long been regarded as textbook examples of quadrupole vibrators. The low-lying spectra of $^{110\text{--}116}$Cd are shown in Fig.~\ref{fig:Cdvib}, with the levels grouped according to the traditional phonon assignments. The ratio $E(4^+_1)/E(2^+_1)=2.3\text{--}2.4$ is close to the harmonic value 2 in all of them, and $E(2^+_1)$ decreases smoothly from 658~keV to 513~keV towards the middle of the neutron shell. Near $2\hbar\omega_2$ ($\hbar\omega_2=E(2^+_1)$) there is a $0^+,2^+,4^+$ triplet, and near $3\hbar\omega_2$ a quintuplet $0^+,2^+,3^+,4^+,6^+$. The multiplets lie above the harmonic energies (the three-phonon states by up to $\sim$30\% in $^{116}$Cd) and their members are split, i.e.\ the vibrations are anharmonic. In addition, there are states which do not fit into the phonon scheme at all. The most important is the \emph{intruder band} built on an extra $0^+$ state close to the two-phonon triplet (it comes lowest, at about 1.1--1.2~MeV, near the neutron mid-shell in $^{112,114}$Cd): a $\pi(2p\text{-}4h)$ configuration, in which a proton pair is lifted across the $Z=50$ gap. This configuration is deformed, and its $0^+,2^+,4^+$ members form a rotational-like sequence that mixes with the phonon states of the same spin. Detailed $\gamma$-ray spectroscopy has shown that, although the $E2$ decays of e.g.\ the $3^+$ and $4^+$ members of the three-phonon quintuplet are collective, the $0^+$ and $2^+$ members of the two- and three-phonon multiplets do not decay as the harmonic vibrator predicts. This led to the reinterpretation of $^{110,112}$Cd as examples of multiple shape coexistence (P.~E.~Garrett and J.~L.~Wood, J.~Phys.~G \textbf{37}, 064028 (2010); P.~E.~Garrett \emph{et al.}, Phys.\ Rev.\ Lett.\ \textbf{123}, 142502 (2019); Phys.\ Rev.\ C \textbf{101}, 044302 (2020)). The Cd isotopes thus illustrate both the success and the limits of the simple vibrational picture.
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.95\linewidth]{cd_vibrators.png}
+\caption{Low-lying positive-parity levels of $^{110\text{--}116}$Cd grouped into quadrupole-phonon multiplets ($N$ = number of phonons), with the traditional assignments of the two-phonon triplets and three-phonon quintuplets, and the lowest members of the $\pi(2p\text{-}4h)$ intruder band. Assignments: $^{110,112}$Cd as in P.~E.~Garrett \emph{et al.}, Phys.\ Rev.\ C \textbf{101}, 044302 (2020); $^{114,116}$Cd from the ENSDF evaluations. Dashed levels (grey labels): tentative assignments based only on systematics. Dashed lines: harmonic limit $N\hbar\omega_2$ with $\hbar\omega_2=E(2^+_1)$. Level energies in keV. Data: ENSDF, via the IAEA LiveChart of Nuclides.}
+\label{fig:Cdvib}
+\end{figure}
+
+\paragraph{E2 transitions in the vibrational model}
 Let us assume $E2$ transitions between the vibrational states ($0^+_2,2^+_2,4^+_1\xrightarrow{E2}2^+_1\xrightarrow{E2}0^+_1$; the operator $\alpha_{2\mu}$ does not connect $2^+_2\to0^+_1$ in the lowest order, and $M1$ transitions are absent), with
 \[
 B(XJ,J_i\to J_f)=\frac{\big|\braket{f\|\op{\mathcal M}^X_J\|i}\big|^2}{2J_i+1},\qquad
@@ -2432,11 +2487,7 @@ B(XJ,J_i\to J_f)=\frac{\big|\braket{f\|\op{\mathcal M}^X_J\|i}\big|^2}{2J_i+1},\
 \]
 $\ket i=\ket{J_iM_i}$, $\ket f=\ket{J_fM_f}$. In the long-wave limit the transition operator is
 \[
-\op{\mathcal M}^E_{JM}=\sum_{i=1}^Ae^{(i)}r_i^J\,Y_{JM}(\vartheta_i,\varphi_i)
-\]
-\[
-\text{or}\qquad\op{\mathcal M}^E_{JM}=\int\rho(\vec r)\,r^J\,Y_{JM}(\vartheta,\varphi)\,\ud^3r,\quad
-\rho(\vec r)=\sum_{i=1}^Ae^{(i)}\delta(\vec r-\vec r_i).
+\qquad\op{\mathcal M}^E_{JM}=\int\rho(\vec r)\,r^J\,Y_{JM}(\vartheta.\varphi)\,\ud^3r,\quad
 \]
 For constant $\rho$, $J=2$, and $R=R_0\big(1+\sum_\mu\alpha^*_{2\mu}Y_{2\mu}\big)$:
 \[
@@ -2470,30 +2521,35 @@ B(E2,2^+_1\to0^+_1)=\rho^2R_0^{10}\,\frac{\hbar}{2\underbrace{B_2\omega_2}_{\sqr
 \qquad \rho=\frac{Ze}{\frac43\pi R_0^3}=\frac{3Ze}{4\pi R_0^3},\quad \omega_2=\sqrt{\frac{C_2}{B_2}} .
 \]
 We can fix the parameters $C_2$, $B_2$ from the experimental $B(E2,2^+_1\to0^+_1)$ and $E_{2^+_1}\equiv\hbar\omega_2=\hbar\sqrt{C_2/B_2}$.
-One can show
+One easily can show that
 \[
 \boxed{B(E2;\,0^+_2,2^+_2,4^+_1\to2^+_1)=2\,B(E2;\,2^+_1\to0^+_1)},
 \]
-i.e.\ the transitions from the two-phonon triplet are $2\times$ stronger:
-\begin{center}
-\begin{tikzpicture}[scale=0.8]
-\draw (0,3) -- (1,3) node[above,pos=0.5]{$0^+$};
-\draw (1.5,3) -- (2.5,3) node[above,pos=0.5]{$2^+$};
-\draw (3,3) -- (4,3) node[above,pos=0.5]{$4^+$};
-\draw (0.5,1.5) -- (3,1.5) node[right]{$2^+$};
-\draw (0.5,0) -- (3,0) node[right]{$0^+$};
-\draw[->,double] (0.5,2.95) -- (1.3,1.55);
-\draw[->,double] (2,2.95) -- (2,1.55);
-\draw[->,double] (3.5,2.95) -- (2.7,1.55);
-\draw[->] (1.75,1.45) -- (1.75,0.05);
-\node[right] at (4.3,2.2) {$2\times$ stronger $E2$ transitions};
-\end{tikzpicture}
-\end{center}
 
-%--- expanded text ---
-The factor 2 is a consequence of the bosonic character of the phonons: the annihilation operator acting on an $N$-phonon state gives the factor $\sqrt N$, i.e.\ $N$ in the transition probability. In general, $B(E2,N\to N-1)=N\,B(E2,1\to0)$.
+%--- figure: harmonic vibrator E2 strengths ---
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.72\linewidth]{vibrator_be2.png}
+\caption{Schematic spectrum of the harmonic quadrupole vibrator ($N\le3$ phonons) with the $E2$ transition strengths $B(E2;\,i\to f)/B(E2;\,2^+_1\to0^+_1)$ obtained with the lowest-order operator $\op{\mathcal M}^E_{2\mu}\propto\op\alpha_{2\mu}$. Arrow widths are proportional to $B(E2)$. Transitions with $\Delta N_{\rm ph}\neq1$ vanish.} 
+\label{fig:vibBE2}
+\end{figure}
 
-\paragraph{Note:} with $\beta_0^2=\frac{5\hbar}{2B_2\omega_2}$ (the mean square deformation in the ground state) we have $B(E2,2^+_1\to0^+_1)\sim\beta_0^2$.
+The same lowest-order operator $\op{\mathcal M}^E_{2\mu}\propto\op\beta^\dagger_{2\mu}+(-1)^\mu\op\beta_{2-\mu}$ determines all $E2$ rates in the harmonic spectrum; Fig.~\ref{fig:vibBE2} shows the values up to the three-phonon quintuplet, computed by an exact recoupling of the phonons. The general pattern:
+\begin{itemize}
+\item only $\Delta N_{\rm ph}=\pm1$ transitions are allowed: crossover transitions ($\Delta N_{\rm ph}=2$, e.g.\ $2^+_2\to0^+_1$) and transitions inside a multiplet vanish, and so do all static quadrupole moments;
+\item every member of the $N$-phonon multiplet decays with the total strength
+\[
+\sum_f B(E2;\,N\,J_i\to N-1\,J_f)=N\,B(E2;\,2^+_1\to0^+_1),
+\]
+(the $\op\beta$ annihilates one of $N$ phonons, $|\sqrt N|^2=N$). The states $0^+$ and $6^+$ of the quintuplet have only one final state and carry the full value 3, while the $2^+$, $3^+$, $4^+$ members fragment it, e.g.\ $2^+_3\to0^+_2,2^+_2,4^+_1$ with $\tfrac75:\tfrac47:\tfrac{36}{35}$.
+\end{itemize}
+These ratios test vibrational character more sharply than the energies do. In the Cd isotopes (Fig.~\ref{fig:Cdvib}) the picture is mixed (ENSDF values). On one hand, $B(E2;4^+_1\to2^+_1)/B(E2;2^+_1\to0^+_1)=1.6$ ($^{110}$Cd) and $2.1$ ($^{112}$Cd). The $3^+$ and $4^+$ quintuplet members also decay mainly to the two-phonon $2^+$ and $4^+$ states, with strengths of 25--65~W.u.\ (compared with $\approx30$~W.u.\ for $2^+_1\to0^+_1$). On the other hand, $B(E2;6^+_1\to4^+_1)$ in $^{110}$Cd is only $1.5\times$ the $2^+_1\to0^+_1$ value, not $3\times$. The two-phonon $0^+$ state of $^{112}$Cd decays to $2^+_1$ with only 0.012~W.u.; its strength goes to $2^+_2$ instead. Such discrepancies of the $0^+$ and $2^+$ members are the main argument against simple the harmonic interpretation (Garrett \& Wood 2010, cited above).
+
+It is not surprising that the simple harmonic picture is only an approximation. The potential is not exactly quadratic. One can include anharmonicities in the Hamiltonian, e.g. by adding higher powers of   $\alpha_{2\mu}$ to the potential. This leads to a splitting of the multiplets and to nonzero crossover transitions. The $E2$ operator can also be expanded in powers of $\alpha_{2\mu}$, which gives rise to crossover transitions and static quadrupole moments. The anharmonicities are usually small, but they can be enhanced by mixing with other configurations (e.g. intruder bands). In the Cd isotopes, the $0^+$ and $2^+$ members of the two-phonon triplet are strongly mixed with the intruder band, which explains their anomalous decay properties. 
+
+In spite of these complications, the harmonic quadrupole vibrator can be considered as a useful zeroth-order approximation for nuclei near closed shells, and represents the spherical harmonic limit of more general collective models. The main idea, that the low-lying states of these nuclei can be described as quantized vibrations of the nuclear surface, is still valid.  
+
+Examples of other vibrational states of different multipolarities are the octupole vibrations ($\lambda=3$). In some nuclei strong $B(E3,3^-_1 \rightarrow 0^+_1)$ transitions are observed. It is naturally expected that such transitions are associated with octupole vibrations. For example, the $3^-_1$ state in $^{208}$Pb is interpreted as one-phonon octupole vibrations, and the $0^+,2^+,4^+$ triplet at about 5~MeV is interpreted as a two-phonon octupole multiplet.
 
 %=====================================================================
 \section{Rotational motion of deformed nuclei}
