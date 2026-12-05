@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.4)  2 DEC 2026 10:47
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.4)  5 DEC 2026 18:16
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -806,37 +806,37 @@ m/it/10.95 `\OT1/cmr/m/n/10.95 0[]\OML/cmm/m/it/10.95 L[]\OT1/cmr/m/n/10.95 0[]
 [] [] []
  []
 
-[27] [28] [29] [30] [31] [32] [33] [34] [35] [36]
-<weisskopf_rates.png, id=336, 520.344pt x 433.62pt>
+[27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37]
+<weisskopf_rates.png, id=348, 520.344pt x 433.62pt>
 File: weisskopf_rates.png Graphic file (type png)
 <use weisskopf_rates.png>
-Package pdftex.def Info: weisskopf_rates.png  used on input line 1883.
+Package pdftex.def Info: weisskopf_rates.png  used on input line 1897.
 (pdftex.def)             Requested size: 418.82375pt x 349.0336pt.
-<bwu_distribution.png, id=337, 520.344pt x 216.81pt>
+<bwu_distribution.png, id=349, 520.344pt x 216.81pt>
 File: bwu_distribution.png Graphic file (type png)
 <use bwu_distribution.png>
-Package pdftex.def Info: bwu_distribution.png  used on input line 1889.
+Package pdftex.def Info: bwu_distribution.png  used on input line 1903.
 (pdftex.def)             Requested size: 455.24411pt x 189.69504pt.
- [37] [38 <./weisskopf_rates.png> <./bwu_distribution.png>]
-<e2plus_3d.png, id=355, 518.7015pt x 474.354pt>
+ [38] [39 <./weisskopf_rates.png>]
+<e2plus_3d.png, id=366, 518.7015pt x 474.354pt>
 File: e2plus_3d.png Graphic file (type png)
 <use e2plus_3d.png>
-Package pdftex.def Info: e2plus_3d.png  used on input line 1908.
+Package pdftex.def Info: e2plus_3d.png  used on input line 1922.
 (pdftex.def)             Requested size: 341.43307pt x 312.24223pt.
-<be2_chains.png, id=356, 375.804pt x 766.062pt>
+<be2_chains.png, id=367, 375.804pt x 766.062pt>
 File: be2_chains.png Graphic file (type png)
 <use be2_chains.png>
-Package pdftex.def Info: be2_chains.png  used on input line 1916.
+Package pdftex.def Info: be2_chains.png  used on input line 1930.
 (pdftex.def)             Requested size: 282.24911pt x 575.3867pt.
- [39 <./e2plus_3d.png>] [40 <./be2_chains.png>]
-[41] [42]
-<multipoles_3d.png, id=385, 595.242pt x 161.622pt>
+ [40 <./bwu_distribution.png>] [41 <./e2plus_3d.png>] [42 <./be2_chains.png>] [
+43]
+<multipoles_3d.png, id=396, 595.242pt x 161.622pt>
 File: multipoles_3d.png Graphic file (type png)
 <use multipoles_3d.png>
-Package pdftex.def Info: multipoles_3d.png  used on input line 2060.
+Package pdftex.def Info: multipoles_3d.png  used on input line 2074.
 (pdftex.def)             Requested size: 432.48051pt x 117.43063pt.
- [43 <./multipoles_3d.png>]
-Overfull \hbox (5.47914pt too wide) detected at line 2130
+ [44] [45 <./multipoles_3d.png>]
+Overfull \hbox (5.47914pt too wide) detected at line 2144
 []\OML/cmm/m/it/10.95 [] \OMS/cmsy/m/n/10.95 ^^B \OML/cmm/m/it/10.95 [][][] \
 OT1/cmr/m/n/10.95 = [] []2\OML/cmm/m/it/10.95 ^^V \OT1/cmr/m/n/10.95 2 [][]00[]
 \OML/cmm/m/it/10.95 [][] \OT1/cmr/m/n/10.95 = [](\OMS/cmsy/m/n/10.95 ^^@\OT1/
@@ -846,7 +846,7 @@ cmr/m/n/10.95 1)[][] \OML/cmm/m/it/10.95 [][] \OT1/cmr/m/n/10.95 = [] [] \OML
  []
 
 
-Overfull \hbox (2.35889pt too wide) detected at line 2147
+Overfull \hbox (2.35889pt too wide) detected at line 2161
 \OT1/cmr/m/n/10.95 = [][]\OML/cmm/m/it/10.95 [] [] []\OT1/cmr/m/n/10.95 2\OML/
 cmm/m/it/10.95 ^^W \OT1/cmr/m/n/10.95 2 [][]20[]\OML/cmm/m/it/10.95 [][] \OT1
 /cmr/m/n/10.95 + \OML/cmm/m/it/10.95 [] [] []\OT1/cmr/m/n/10.95 2\OML/cmm/m/it
@@ -856,27 +856,27 @@ cmm/m/it/10.95 ^^W \OT1/cmr/m/n/10.95 2 [][]20[]\OML/cmm/m/it/10.95 [][] \OT1
 0.95 ^^W[][]\OT1/cmr/m/n/10.95 2 [][]\OML/cmm/m/it/10.95 [][][]
  []
 
-[44] [45]
-<beta_gamma_shapes.png, id=401, 354.123pt x 304.5195pt>
+[46]
+<beta_gamma_shapes.png, id=413, 354.123pt x 304.5195pt>
 File: beta_gamma_shapes.png Graphic file (type png)
 <use beta_gamma_shapes.png>
-Package pdftex.def Info: beta_gamma_shapes.png  used on input line 2223.
+Package pdftex.def Info: beta_gamma_shapes.png  used on input line 2237.
 (pdftex.def)             Requested size: 341.43307pt x 293.62714pt.
- [46 <./beta_gamma_shapes.png>] [47] [48]
-Overfull \hbox (0.35808pt too wide) detected at line 2394
+ [47] [48 <./beta_gamma_shapes.png>] [49] [50]
+Overfull \hbox (0.35808pt too wide) detected at line 2408
 [][]\OML/cmm/m/it/10.95 ; [][] \OT1/cmr/m/n/10.95 = [](\OMS/cmsy/m/n/10.95 ^^@\
 OML/cmm/m/it/10.95 i\OT1/cmr/m/n/10.95 )[] [] +\OML/cmm/m/it/10.95 i[][] [] \OT
 1/cmr/m/n/10.95 = \OML/cmm/m/it/10.95 ^^N[]^^N[]
  []
 
-[49] [50]
-<cd_vibrators.png, id=427, 592.2855pt x 549.252pt>
+[51]
+<cd_vibrators.png, id=439, 592.2855pt x 549.252pt>
 File: cd_vibrators.png Graphic file (type png)
 <use cd_vibrators.png>
-Package pdftex.def Info: cd_vibrators.png  used on input line 2477.
+Package pdftex.def Info: cd_vibrators.png  used on input line 2491.
 (pdftex.def)             Requested size: 432.48051pt x 401.05957pt.
- [51] [52 <./cd_vibrators.png>]
-Overfull \hbox (4.01561pt too wide) detected at line 2522
+ [52]
+Overfull \hbox (4.01561pt too wide) detected at line 2536
 \OML/cmm/m/it/10.95 B\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 E\OT1/cmr/m/n/10.9
 5 2\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 2[] \OMS/cmsy/m/n/10.95 ! \OT1/cmr/
 m/n/10.95 0[]) = \OML/cmm/m/it/10.95 ^^Z[]R[] [] \OT1/cmr/m/n/10.95 = [][]\OML/
@@ -884,19 +884,19 @@ cmm/m/it/10.95 R[][][][];  ^^Z \OT1/cmr/m/n/10.95 = [] = []\OML/cmm/m/it/10.95
 ;  ![] \OT1/cmr/m/n/10.95 = []\OML/cmm/m/it/10.95 :
  []
 
-<vibrator_be2.png, id=440, 362.664pt x 315.6885pt>
+<vibrator_be2.png, id=446, 362.664pt x 315.6885pt>
 File: vibrator_be2.png Graphic file (type png)
 <use vibrator_be2.png>
-Package pdftex.def Info: vibrator_be2.png  used on input line 2532.
+Package pdftex.def Info: vibrator_be2.png  used on input line 2546.
 (pdftex.def)             Requested size: 327.7763pt x 285.32127pt.
-[53 <./vibrator_be2.png>] [54]
-Overfull \hbox (2.91022pt too wide) in paragraph at lines 2618--2619
+[53] [54 <./cd_vibrators.png>] [55 <./vibrator_be2.png>] [56]
+Overfull \hbox (2.91022pt too wide) in paragraph at lines 2632--2633
 []\T1/cmr/m/n/10.95 The rigid-body value for a quadrupole-deformed nu-cleus is 
 ap-prox-i-mately $\OMS/cmsy/m/n/10.95 J[] ^^Y []\OML/cmm/m/it/10.95 AmR[]\OT1/c
 mr/m/n/10.95 (1 +
  []
 
-[55] [56] [57] [58] [59] [60] (./NJSF064_block2_expanded.aux)
+[57] [58] [59] [60] [61] (./NJSF064_block2_expanded.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
@@ -906,8 +906,8 @@ Package rerunfilecheck Info: File `NJSF064_block2_expanded.out' has not changed
 (rerunfilecheck)             Checksum: B9759BEF946B7BF2417CB614D1DFBAAB;5540.
  ) 
 Here is how much of TeX's memory you used:
- 25644 strings out of 474222
- 485831 string characters out of 5748734
+ 25647 strings out of 474222
+ 485860 string characters out of 5748734
  1971975 words of memory out of 5000000
  47389 multiletter control sequences out of 15000+600000
  578542 words of font info for 93 fonts, out of 8000000 for 9000
@@ -940,10 +940,10 @@ rm0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/sha
 re/texmf/fonts/type1/public/cm-super/sfrm1095.pfb></usr/share/texmf/fonts/type1
 /public/cm-super/sfrm1200.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfr
 m1728.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfti1095.pfb>
-Output written on NJSF064_block2_expanded.pdf (60 pages, 4507387 bytes).
+Output written on NJSF064_block2_expanded.pdf (61 pages, 4523595 bytes).
 PDF statistics:
- 646 PDF objects out of 1000 (max. 8388607)
- 482 compressed objects within 5 object streams
- 127 named destinations out of 1000 (max. 500000)
+ 659 PDF objects out of 1000 (max. 8388607)
+ 493 compressed objects within 5 object streams
+ 130 named destinations out of 1000 (max. 500000)
  267 words of extra memory for PDF output out of 10000 (max. 10000000)
 

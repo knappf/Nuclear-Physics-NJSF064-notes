@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796204863.20396 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1796204892.7502 0
+["pdflatex"] 1796490986.08278 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1796491020.46861 0
   "/etc/texmf/web2c/texmf.cnf" 1756997797.69912 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
@@ -205,12 +205,12 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1756998533.77461 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1756998579 8214474 c258e9409c82f9998d352d6cdb6a9883 ""
-  "NJSF064_block2_expanded.aux" 1796204892.21443 25891 be12f7795237f94e4ad5fdf3b4e904c8 "pdflatex"
-  "NJSF064_block2_expanded.out" 1796204892.21843 5540 b9759bef946b7bf2417cb614d1dfbaab "pdflatex"
-  "NJSF064_block2_expanded.tex" 1796204856.73867 181126 0fa9fa6c17525a8ffebf03f306faaddf ""
+  "NJSF064_block2_expanded.aux" 1796491019.578 26979 fb13e88e7c3610a496904a26064b5bc0 "pdflatex"
+  "NJSF064_block2_expanded.out" 1796491019.582 5540 b9759bef946b7bf2417cb614d1dfbaab "pdflatex"
+  "NJSF064_block2_expanded.tex" 1796490962.54602 184533 e70b4343feffd124b22e501ba262d5b0 ""
   "be2_chains.png" 1796116868.62538 386556 819b32cc497b437d8d4a2a939bfc9455 ""
   "beta_gamma_shapes.png" 1796135998.20132 175172 74f5a1bda7bc554c88e60d9412f6f4a2 ""
-  "bwu_distribution.png" 1795963687.5111 161125 8337edaf0d07f5f36955f92ad0e812a3 ""
+  "bwu_distribution.png" 1796210600.89163 165139 77e05476bc5b4a13924ec2acc139486f ""
   "cd_vibrators.png" 1796140598.07908 200295 a34d72a57ec6041e38611e697222f3c1 ""
   "density_profiles.png" 1795463914.37469 239619 f9ad6ea5dafae72b2752748a0c3aa072 ""
   "e2plus.png" 1795104206.04985 233512 7a5d33031a52c105de4d063c6c0aed3e ""
@@ -223,7 +223,7 @@
   "sp_evolution_A.png" 1795532953.72678 796827 77c62d4bda29f97c11001adc2247cb55 ""
   "sp_spectra.png" 1795423319.62373 198132 466b7faffed72b2fd6dd5dbf78197f02 ""
   "vibrator_be2.png" 1796154535.32745 92627 a414db05484532019ac35f0afba9916a ""
-  "weisskopf_rates.png" 1796025835.61559 522846 ccb1e84280d2dde99e0db9cfc4200aeb ""
+  "weisskopf_rates.png" 1796210600.89097 526616 21875ebcf2d78a6f08081ec61ab4fb33 ""
   (generated)
   "NJSF064_block2_expanded.aux"
   "NJSF064_block2_expanded.log"
