@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.4)  5 DEC 2026 18:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.4)  8 DEC 2026 15:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -726,12 +726,12 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 47.
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-<s2n_s2p.png, id=93, 476.982pt x 534.798pt>
+<s2n_s2p.png, id=85, 476.982pt x 534.798pt>
 File: s2n_s2p.png Graphic file (type png)
 <use s2n_s2p.png>
 Package pdftex.def Info: s2n_s2p.png  used on input line 69.
 (pdftex.def)             Requested size: 386.96027pt x 433.86948pt.
-<e2plus.png, id=97, 476.982pt x 534.798pt>
+<e2plus.png, id=89, 476.982pt x 534.798pt>
 File: e2plus.png Graphic file (type png)
 <use e2plus.png>
 Package pdftex.def Info: e2plus.png  used on input line 78.
@@ -746,32 +746,32 @@ Overfull \hbox (10.74733pt too wide) detected at line 295
  []
 
 [6] [7]
-<sp_spectra.png, id=155, 520.344pt x 607.068pt>
+<sp_spectra.png, id=147, 520.344pt x 607.068pt>
 File: sp_spectra.png Graphic file (type png)
 <use sp_spectra.png>
 Package pdftex.def Info: sp_spectra.png  used on input line 408.
 (pdftex.def)             Requested size: 386.96027pt x 451.47421pt.
  [8{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
 [9 <./sp_spectra.png>] [10] [11]
-<radial_wf.png, id=180, 520.344pt x 534.798pt>
+<radial_wf.png, id=172, 520.344pt x 534.798pt>
 File: radial_wf.png Graphic file (type png)
 <use radial_wf.png>
 Package pdftex.def Info: radial_wf.png  used on input line 549.
 (pdftex.def)             Requested size: 455.24411pt x 467.91446pt.
  [12] [13 <./radial_wf.png>]
-<density_profiles.png, id=195, 520.344pt x 375.804pt>
+<density_profiles.png, id=186, 520.344pt x 375.804pt>
 File: density_profiles.png Graphic file (type png)
 <use density_profiles.png>
 Package pdftex.def Info: density_profiles.png  used on input line 559.
 (pdftex.def)             Requested size: 455.24411pt x 328.80475pt.
  [14 <./density_profiles.png>] [15]
-<sp_evolution_A.png, id=213, 975.645pt x 693.792pt>
+<sp_evolution_A.png, id=205, 975.645pt x 693.792pt>
 File: sp_evolution_A.png Graphic file (type png)
 <use sp_evolution_A.png>
 Package pdftex.def Info: sp_evolution_A.png  used on input line 673.
 (pdftex.def)             Requested size: 455.24411pt x 323.7321pt.
  [16 <./sp_evolution_A.png>] [17] [18]
-<schmidt_lines.png, id=236, 520.344pt x 295.9785pt>
+<schmidt_lines.png, id=228, 520.344pt x 295.9785pt>
 File: schmidt_lines.png Graphic file (type png)
 <use schmidt_lines.png>
 Package pdftex.def Info: schmidt_lines.png  used on input line 821.
@@ -794,7 +794,7 @@ Overfull \hbox (2.1093pt too wide) in paragraph at lines 1056--1057
  []
 
 [23] [24] [25]
-<oxygen_usd.png, id=278, 939.51pt x 476.982pt>
+<oxygen_usd.png, id=270, 939.51pt x 476.982pt>
 File: oxygen_usd.png Graphic file (type png)
 <use oxygen_usd.png>
 Package pdftex.def Info: oxygen_usd.png  used on input line 1273.
@@ -807,30 +807,30 @@ m/it/10.95 `\OT1/cmr/m/n/10.95 0[]\OML/cmm/m/it/10.95 L[]\OT1/cmr/m/n/10.95 0[]
  []
 
 [27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37]
-<weisskopf_rates.png, id=348, 520.344pt x 433.62pt>
+<weisskopf_rates.png, id=340, 520.344pt x 433.62pt>
 File: weisskopf_rates.png Graphic file (type png)
 <use weisskopf_rates.png>
 Package pdftex.def Info: weisskopf_rates.png  used on input line 1897.
 (pdftex.def)             Requested size: 418.82375pt x 349.0336pt.
-<bwu_distribution.png, id=349, 520.344pt x 216.81pt>
+<bwu_distribution.png, id=341, 520.344pt x 216.81pt>
 File: bwu_distribution.png Graphic file (type png)
 <use bwu_distribution.png>
 Package pdftex.def Info: bwu_distribution.png  used on input line 1903.
 (pdftex.def)             Requested size: 455.24411pt x 189.69504pt.
  [38] [39 <./weisskopf_rates.png>]
-<e2plus_3d.png, id=366, 518.7015pt x 474.354pt>
+<e2plus_3d.png, id=358, 518.7015pt x 474.354pt>
 File: e2plus_3d.png Graphic file (type png)
 <use e2plus_3d.png>
 Package pdftex.def Info: e2plus_3d.png  used on input line 1922.
 (pdftex.def)             Requested size: 341.43307pt x 312.24223pt.
-<be2_chains.png, id=367, 375.804pt x 766.062pt>
+<be2_chains.png, id=359, 375.804pt x 766.062pt>
 File: be2_chains.png Graphic file (type png)
 <use be2_chains.png>
 Package pdftex.def Info: be2_chains.png  used on input line 1930.
 (pdftex.def)             Requested size: 282.24911pt x 575.3867pt.
  [40 <./bwu_distribution.png>] [41 <./e2plus_3d.png>] [42 <./be2_chains.png>] [
 43]
-<multipoles_3d.png, id=396, 595.242pt x 161.622pt>
+<multipoles_3d.png, id=388, 595.242pt x 161.622pt>
 File: multipoles_3d.png Graphic file (type png)
 <use multipoles_3d.png>
 Package pdftex.def Info: multipoles_3d.png  used on input line 2074.
@@ -857,7 +857,7 @@ cmm/m/it/10.95 ^^W \OT1/cmr/m/n/10.95 2 [][]20[]\OML/cmm/m/it/10.95 [][] \OT1
  []
 
 [46]
-<beta_gamma_shapes.png, id=413, 354.123pt x 304.5195pt>
+<beta_gamma_shapes.png, id=405, 354.123pt x 304.5195pt>
 File: beta_gamma_shapes.png Graphic file (type png)
 <use beta_gamma_shapes.png>
 Package pdftex.def Info: beta_gamma_shapes.png  used on input line 2237.
@@ -870,7 +870,7 @@ OML/cmm/m/it/10.95 i\OT1/cmr/m/n/10.95 )[] [] +\OML/cmm/m/it/10.95 i[][] [] \OT
  []
 
 [51]
-<cd_vibrators.png, id=439, 592.2855pt x 549.252pt>
+<cd_vibrators.png, id=431, 592.2855pt x 549.252pt>
 File: cd_vibrators.png Graphic file (type png)
 <use cd_vibrators.png>
 Package pdftex.def Info: cd_vibrators.png  used on input line 2491.
@@ -884,32 +884,33 @@ cmm/m/it/10.95 R[][][][];  ^^Z \OT1/cmr/m/n/10.95 = [] = []\OML/cmm/m/it/10.95
 ;  ![] \OT1/cmr/m/n/10.95 = []\OML/cmm/m/it/10.95 :
  []
 
-<vibrator_be2.png, id=446, 362.664pt x 315.6885pt>
+<vibrator_be2.png, id=438, 362.664pt x 315.6885pt>
 File: vibrator_be2.png Graphic file (type png)
 <use vibrator_be2.png>
 Package pdftex.def Info: vibrator_be2.png  used on input line 2546.
 (pdftex.def)             Requested size: 327.7763pt x 285.32127pt.
-[53] [54 <./cd_vibrators.png>] [55 <./vibrator_be2.png>] [56]
-Overfull \hbox (2.91022pt too wide) in paragraph at lines 2632--2633
-[]\T1/cmr/m/n/10.95 The rigid-body value for a quadrupole-deformed nu-cleus is 
-ap-prox-i-mately $\OMS/cmsy/m/n/10.95 J[] ^^Y []\OML/cmm/m/it/10.95 AmR[]\OT1/c
-mr/m/n/10.95 (1 +
- []
-
-[57] [58] [59] [60] [61] (./NJSF064_block2_expanded.aux)
+[53] [54 <./cd_vibrators.png>] [55 <./vibrator_be2.png>] [56] [57] [58]
+[59]
+<axial_rotor_spectra.png, id=485, 526.914pt x 536.769pt>
+File: axial_rotor_spectra.png Graphic file (type png)
+<use axial_rotor_spectra.png>
+Package pdftex.def Info: axial_rotor_spectra.png  used on input line 2817.
+(pdftex.def)             Requested size: 432.48051pt x 440.57114pt.
+ [60] [61 <./axial_rotor_spectra.png>] [62] [63] [64] [65] [66]
+(./NJSF064_block2_expanded.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
 Package rerunfilecheck Info: File `NJSF064_block2_expanded.out' has not changed
 .
-(rerunfilecheck)             Checksum: B9759BEF946B7BF2417CB614D1DFBAAB;5540.
+(rerunfilecheck)             Checksum: C7E60CE2F568B8C8736A06984100D3BA;4933.
  ) 
 Here is how much of TeX's memory you used:
- 25647 strings out of 474222
- 485860 string characters out of 5748734
+ 25782 strings out of 474222
+ 488213 string characters out of 5748734
  1971975 words of memory out of 5000000
- 47389 multiletter control sequences out of 15000+600000
+ 47514 multiletter control sequences out of 15000+600000
  578542 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  102i,13n,107p,2043b,906s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -922,28 +923,30 @@ mf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb></usr/share/texlive/texmf-dist
 type1/public/amsfonts/cm/cmmi9.pfb></usr/share/texlive/texmf-dist/fonts/type1/p
 ublic/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/a
 msfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7
-.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></u
-sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share
-/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texli
-ve/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/
-fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/t
-ype1/public/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
-blic/amsfonts/latxfont/line10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pu
-blic/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
-lic/amsfonts/symbols/msbm10.pfb></usr/share/texmf/fonts/type1/public/cm-super/s
-fbx1095.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1200.pfb></usr/sh
-are/texmf/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fonts/type
-1/public/cm-super/sfrm0800.pfb></usr/share/texmf/fonts/type1/public/cm-super/sf
-rm0900.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/sha
-re/texmf/fonts/type1/public/cm-super/sfrm1095.pfb></usr/share/texmf/fonts/type1
-/public/cm-super/sfrm1200.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfr
-m1728.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfti1095.pfb>
-Output written on NJSF064_block2_expanded.pdf (61 pages, 4523595 bytes).
+/cm/cmr5.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></u
+sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share
+/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb></usr/share/texlive
+/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/f
+onts/type1/public/amsfonts/cm/cmsy7.pfb></usr/share/texlive/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/pub
+lic/amsfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/latxfont/line10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/ams
+fonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsf
+onts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/symbols/msbm7.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfbx1095.pf
+b></usr/share/texmf/fonts/type1/public/cm-super/sfbx1200.pfb></usr/share/texmf/
+fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texmf/fonts/type1/public/c
+m-super/sfrm0800.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0900.pfb
+></usr/share/texmf/fonts/type1/public/cm-super/sfrm1000.pfb></usr/share/texmf/f
+onts/type1/public/cm-super/sfrm1095.pfb></usr/share/texmf/fonts/type1/public/cm
+-super/sfrm1200.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1728.pfb>
+</usr/share/texmf/fonts/type1/public/cm-super/sfti1095.pfb>
+Output written on NJSF064_block2_expanded.pdf (66 pages, 4736041 bytes).
 PDF statistics:
- 659 PDF objects out of 1000 (max. 8388607)
- 493 compressed objects within 5 object streams
- 130 named destinations out of 1000 (max. 500000)
- 267 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 698 PDF objects out of 1000 (max. 8388607)
+ 519 compressed objects within 6 object streams
+ 140 named destinations out of 1000 (max. 500000)
+ 262 words of extra memory for PDF output out of 10000 (max. 10000000)
 

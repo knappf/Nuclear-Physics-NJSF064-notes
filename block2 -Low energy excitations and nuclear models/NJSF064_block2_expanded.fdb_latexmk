@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796490986.08278 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1796491020.46861 0
+["pdflatex"] 1796740557.61581 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1796740599.16327 0
   "/etc/texmf/web2c/texmf.cnf" 1756997797.69912 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
@@ -48,6 +48,7 @@
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb" 1248133631 36094 798f80770b3b148ceedd006d487db67c ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1248133631 35752 024fb6c41858982481f6968b5fc26508 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb" 1248133631 32722 d7379af29a190c3f453aba36302ff5a9 ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb" 1248133631 31809 8670ca339bf94e56da1fc21c80635e2a ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb" 1248133631 32734 69e00a6b65cedb993666e42eedb3d48f ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb" 1248133631 32762 224316ccc9ad3ca0423a14971cfa7fc1 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb" 1248133631 32726 0a1aea6fcd6468ee2cf64d891f5c43c8 ""
@@ -60,6 +61,7 @@
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/latxfont/line10.pfb" 1248133631 11493 4f5ed183a47d3197cf8cd322325db6de ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb" 1248133631 31764 459c573c03a4949a528c2cc7f557e217 ""
   "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb" 1248133631 34694 ad62b13721ee8eda1dcc8993c8bd7041 ""
+  "/usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb" 1248133631 35309 940e81a5b9e04201a07e8b33a3ae6e64 ""
   "/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii" 1461363279 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "/usr/share/texlive/texmf-dist/tex/generic/atbegshi/atbegshi.sty" 1575674566 24708 5584a51a7101caf7e6bbf1fc27d8f7b1 ""
   "/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty" 1576625341 40635 c40361e206be584d448876bba8a64a3b ""
@@ -205,9 +207,10 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1756998533.77461 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1756998579 8214474 c258e9409c82f9998d352d6cdb6a9883 ""
-  "NJSF064_block2_expanded.aux" 1796491019.578 26979 fb13e88e7c3610a496904a26064b5bc0 "pdflatex"
-  "NJSF064_block2_expanded.out" 1796491019.582 5540 b9759bef946b7bf2417cb614d1dfbaab "pdflatex"
-  "NJSF064_block2_expanded.tex" 1796490962.54602 184533 e70b4343feffd124b22e501ba262d5b0 ""
+  "NJSF064_block2_expanded.aux" 1796740598.39093 29158 6817fe8aa07d54021849d4fe127c8f24 "pdflatex"
+  "NJSF064_block2_expanded.out" 1796740598.39493 4933 c7e60ce2f568b8c8736a06984100d3ba "pdflatex"
+  "NJSF064_block2_expanded.tex" 1796740520.69898 201586 6b42b28c65f32d53aa07549b1997c270 ""
+  "axial_rotor_spectra.png" 1796736557.10992 249243 f034eb8b43902102b9760d5fd7bec7d1 ""
   "be2_chains.png" 1796116868.62538 386556 819b32cc497b437d8d4a2a939bfc9455 ""
   "beta_gamma_shapes.png" 1796135998.20132 175172 74f5a1bda7bc554c88e60d9412f6f4a2 ""
   "bwu_distribution.png" 1796210600.89163 165139 77e05476bc5b4a13924ec2acc139486f ""

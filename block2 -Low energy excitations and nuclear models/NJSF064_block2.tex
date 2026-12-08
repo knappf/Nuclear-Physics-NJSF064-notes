@@ -2426,10 +2426,35 @@ T_{\rm rot}=\frac12\sum_{k=1}^3\mathcal J_k\,\omega_k^2 ,
 \]
 where $\mathcal J_k$ are the components of the moment of inertia in the body-fixed (rotating) frame and $\omega_k$ are the components of the angular velocity around the body-fixed axes (in which the moment of inertia is diagonal with elements $\mathcal J_k$). $T_{\rm rot}$ is the collective rotational energy.
 
-If $\beta$ and $\gamma$ are not constant, rotational and vibrational motion are coupled in a complicated way, since $\mathcal J_k$ are functions of $\beta,\gamma$. One can derive the values for an irrotational liquid and for a rigid body; the experimental values $\mathcal J^{\rm exp}$ satisfy
+If $\beta$ and $\gamma$ are not constant, rotational and vibrational motion are coupled in a complicated way, since $\mathcal J_k$ are functions of $\beta,\gamma$. One can derive the values for an irrotational liquid and for a rigid body.
+
+\paragraph{Irrotational flow.} The derivation of $T$ from $\frac{B_2}{2}\sum_\mu|\dot\alpha_{2\mu}|^2$ gives
+\[
+\mathcal J_k^{\rm irrot}=4B_2\beta^2\sin^2\Big(\gamma-\frac{2\pi k}{3}\Big),\qquad k=1,2,3 .
+\]
+With the liquid-drop mass parameter $B_2=\rho_mR_0^5/2$ and $\rho_m=3Am/(4\pi R_0^3)$ ($m$ is the nucleon mass), $B_2=\frac{3}{8\pi}AmR_0^2$ and
+\[
+\mathcal J_k^{\rm irrot}=\frac{3}{2\pi}AmR_0^2\,\beta^2\sin^2\Big(\gamma-\frac{2\pi k}{3}\Big).
+\]
+In an irrotational flow the matter does not rotate as a whole: only the shape (a surface wave) moves around. The moment of inertia is therefore $\propto\beta^2$, and it vanishes for rotation around a symmetry axis (e.g.\ $\mathcal J_3^{\rm irrot}=0$ for $\gamma=0$).
+
+\paragraph{Rigid body.} For a rigid ellipsoid with the half-axes $R_k=R_0\big[1+\sqrt{5/4\pi}\,\beta\cos(\gamma-2\pi k/3)\big]$ we have $\mathcal J_k=\frac15Am\big(R_i^2+R_j^2\big)$ ($i,j\neq k$). Using $\sum_k\cos(\gamma-2\pi k/3)=0$, to first order in $\beta$,
+\[
+\mathcal J_k^{\rm rigid}\approx\frac25AmR_0^2\Big[1-\sqrt{\frac{5}{4\pi}}\,\beta\cos\Big(\gamma-\frac{2\pi k}{3}\Big)\Big].
+\]
+
+\paragraph{Axially symmetric (prolate) case, $\gamma=0$.}
+\[
+\begin{aligned}
+\mathcal J_1^{\rm irrot}&=\mathcal J_2^{\rm irrot}=\frac{9}{8\pi}AmR_0^2\beta^2, & \mathcal J_3^{\rm irrot}&=0,\\
+\mathcal J_1^{\rm rigid}&=\mathcal J_2^{\rm rigid}=\frac25AmR_0^2\big(1+0.32\beta\big), & \mathcal J_3^{\rm rigid}&=\frac25AmR_0^2\big(1-0.63\beta\big),
+\end{aligned}
+\]
+so $\mathcal J^{\rm irrot}/\mathcal J^{\rm rigid}\approx\frac{45}{16\pi}\beta^2\approx0.9\beta^2$, i.e.\ less than $10\%$ for $\beta=0.3$. The experimental values $\mathcal J^{\rm exp}$ (from $E_{2^+_1}=3\hbar^2/\mathcal J$, see below) satisfy
 \[
 \mathcal J^{\rm irrot}<\mathcal J^{\rm exp}<\mathcal J^{\rm rigid}.
 \]
+Example: $^{168}$Er has $E_{2^+_1}=79.8$~keV, i.e.\ $\hbar^2/2\mathcal J^{\rm exp}=13.3$~keV. With $\beta\approx0.34$ and $R_0=1.2A^{1/3}$~fm we get $\hbar^2/2\mathcal J^{\rm rigid}\approx6.4$~keV and $\hbar^2/2\mathcal J^{\rm irrot}\approx68$~keV, so $\mathcal J^{\rm exp}\approx0.48\,\mathcal J^{\rm rigid}\approx5\,\mathcal J^{\rm irrot}$.
 
 \subsection{Quantized collective (Bohr) Hamiltonian}
 Further, one has to quantize the Hamiltonian ($\beta,\gamma,\vartheta_1,\vartheta_2,\vartheta_3\to$ operators). The result is
@@ -2481,27 +2506,44 @@ E_{\rm rot}=\frac{\hbar^2}{2}\Big[\frac{I(I+1)}{\mathcal J}+\Big(\frac{1}{\mathc
 \]
 where $M$ is the projection of the angular momentum onto the laboratory $z$ axis and $K$ the projection onto the body-fixed $z'$ axis.
 \begin{center}
-\begin{tikzpicture}[scale=0.9]
-\draw[->] (-1.8,0) -- (2.5,0);
-\draw[->] (0,-1.2) -- (0,2.0) node[above]{$z$};
-\draw[rotate=35] (0,0) ellipse (2.2 and 0.9);
-\draw[->] (0,0) -- (35:3.0) node[right]{$z'$};
-\draw[->,thick] (0,0) -- (0.9,1.8) node[above]{$\vec I$};
-\draw[dashed] (0.9,1.8) -- (0,1.8) node[left]{$\hbar M$};
-\draw[dashed] (0.9,1.8) -- ($(35:{0.9*cos(35)+1.8*sin(35)})$);
-\node at (35:1.0) [below right] {$\hbar K$};
+\definecolor{nucfill}{rgb}{0.62,0.72,0.90}\definecolor{nucax}{HTML}{2166AC}\definecolor{angmom}{HTML}{B2182B}
+\begin{tikzpicture}[scale=1.0,>=stealth]
+\draw[->,gray!70] (-2.0,0) -- (2.9,0) node[right,black]{$x$};
+% body (prolate spheroid) with its symmetry axis z'
+\shade[rotate=35,inner color=nucfill!25,outer color=nucfill] (0,0) ellipse (1.6 and 0.62);
+\draw[rotate=35,nucax!80!black] (0,0) ellipse (1.6 and 0.62);
+\draw[->,gray!70] (0,-1.3) -- (0,3.0) node[above,black]{$z$};
+\draw[->,thick,nucax] (0,0) -- (35:3.3) node[above right=-2pt]{$z'$};
+% precession of I about z
+\draw[dashed,angmom!70,thin] (0,2.2) ellipse (0.9 and 0.2);
+% angular momentum and its projections
+\draw[densely dashed,gray] (0.9,2.2) -- (0,2.2);
+\draw[densely dashed,gray] (0.9,2.2) -- (35:1.999);
+\draw[gray] ($(35:1.999)+(125:0.16)$) -- ++(35:-0.16) -- ++(125:-0.16);
+\draw[->,very thick,angmom] (0,0) -- (0.9,2.2) node[above right=-1pt]{$\vec I$};
+\draw[decorate,decoration={brace,amplitude=5pt},thick,angmom] (-0.08,0.03) -- (-0.08,2.17) node[midway,left=6pt,black]{$\hbar M$};
+\draw[decorate,decoration={brace,amplitude=5pt,mirror},thick,nucax] ($(0,0)+(-55:0.75)$) -- ($(35:1.999)+(-55:0.75)$);
+\node at ($(35:1.0)+(-55:1.3)$) {$\hbar K$};
+\draw[gray!60,thin] ($(0,0)+(-55:0.1)$) -- ($(0,0)+(-55:0.68)$);
+\draw[gray!60,thin] ($(35:1.999)+(-55:0.1)$) -- ($(35:1.999)+(-55:0.68)$);
+\fill (0,0) circle (1.2pt);
 \end{tikzpicture}
 \end{center}
 From the expression for $E_{\rm rot}$ we see that for each $K$ we have $E_{\rm rot}\sim I(I+1)$ $\to$ \textbf{rotational band}.
 For the ground state of even-even nuclei $I_{\rm g.s.}=0^+$ $\Rightarrow$ $K=0$ $\Rightarrow$ ground-state band.
 Moreover, the wave function has a symmetry with respect to rotation around any axis perpendicular to $z'$.
 \begin{center}
-\begin{tikzpicture}[scale=0.8]
-\draw (0,0) ellipse (2.2 and 0.7);
-\draw[->] (0,0) -- (3.2,0) node[right]{$z'$};
-\draw[->] (0,0) -- (0,1.3);
-\draw[->] (-0.3,1.0) arc (180:0:0.3 and 0.15);
-\draw (0,0.2) -- (0.2,0.2) -- (0.2,0);
+\definecolor{nucfill}{rgb}{0.62,0.72,0.90}\definecolor{nucax}{HTML}{2166AC}\definecolor{angmom}{HTML}{B2182B}
+\begin{tikzpicture}[scale=0.85,>=stealth]
+\shade[inner color=nucfill!25,outer color=nucfill] (0,0) ellipse (2.2 and 0.75);
+\draw[nucax!80!black] (0,0) ellipse (2.2 and 0.75);
+\draw[->,thick,nucax] (0,0) -- (3.2,0) node[right]{$z'$};
+\draw[densely dashed,nucax] (0,0) -- (-3.0,0) node[left]{$-z'$};
+\draw[->,gray!70!black] (0,-0.75) -- (0,1.55) node[above]{\small axis $\perp z'$};
+\draw[->,thick,angmom] (-0.42,1.0) arc[start angle=190,end angle=-150,x radius=0.42,y radius=0.13];
+\node[angmom] at (0.75,1.15) {$\pi$};
+\draw[->,gray!80!black] (2.7,-0.45) to[bend left=22] node[midway,below=1pt]{\small $\mathcal R_\perp(\pi)$: $z'\to-z'$, the same shape} (-2.7,-0.45);
+\fill (0,0) circle (1.2pt);
 \end{tikzpicture}
 \end{center}
 One can show that this leads to wave functions of the form
@@ -2510,11 +2552,18 @@ One can show that this leads to wave functions of the form
 \]
 $\Rightarrow$ for $K=0$ only even $I$ are allowed $\Rightarrow$ the ground-state band of even-even well-deformed nuclei:
 \begin{center}
-\begin{tikzpicture}[scale=0.8]
-\draw (0,0) -- (2,0) node[right]{$0^+$};
-\draw (0,0.6) -- (2,0.6) node[right]{$2^+$};
-\draw (0,2.0) -- (2,2.0) node[right]{$4^+$};
-\draw (0,4.2) -- (2,4.2) node[right]{$6^+$};
+\definecolor{nucax}{HTML}{2166AC}\definecolor{angmom}{HTML}{B2182B}
+\begin{tikzpicture}[yscale=0.08,xscale=1,>=stealth]
+\foreach \I/\E in {0/0,2/6,4/20,6/42}{
+  \draw[nucax,line width=1.3pt] (0,\E) -- (2.2,\E);
+  \node[right] at (2.2,\E) {$\I^+$};
+  \node[left,gray!40!black] at (0,\E) {\small $\E$};
+}
+\foreach \Ei/\Ef/\x in {6/0/1.65,20/6/1.1,42/20/0.55}{
+  \draw[->,angmom,thick] (\x,\Ei) -- (\x,\Ef);
+}
+\node[angmom,right] at (1.15,13) {\small $E2$};
+\node[gray!40!black] at (-0.45,50) {\small $E\big/\tfrac{\hbar^2}{2\mathcal J}$};
 \end{tikzpicture}
 \end{center}
 \[
@@ -2541,33 +2590,119 @@ The Wigner $D$ functions fulfil
 \int_0^{2\pi}\ud\vartheta_3\int_0^\pi\ud\vartheta_2\sin\vartheta_2\int_0^{2\pi}\ud\vartheta_1\;D^{I*}_{MK}\,D^{I'}_{M'K'}=\frac{8\pi^2}{2I+1}\,\delta_{II'}\delta_{MM'}\delta_{KK'} .
 \]
 
-\subsection{E2 transitions and quadrupole moments in rotational bands}
-The knowledge of the collective wave function allows us to calculate the strong intraband transitions ($I+2\xrightarrow{E2}I\to\dots$). One can show that within the band
-\[
-B(E2,I_i\to I_f)=\frac{\big|\braket{I_fM_fK\|\op{\mathcal M}^{\rm el}_2\|I_iM_iK}\big|^2}{2I_i+1}.
-\]
-For a well-deformed axially symmetric quadrupole shape with deformation $\beta$
-\[
-B(E2,I_i\to I_f)=\Big(\frac{3ZeR_0^2}{4\pi}\Big)^2\beta^2\,\big(I_iK\,20\big|I_fK\big)^2
-\]
-is proportional to $\beta^2$ $\Rightarrow$ this is how we can extract $|\beta|$ from the intensities of $E2$ transitions.
+\paragraph{Experimental rotational spectra: quadrupole versus octupole (pear) shapes.}
+For $K\neq0$ the two terms $\ket{IMK}$ and $\ket{IM\,{-K}}$ are different, so the symmetrization does not remove any state and all $I\ge K$ occur: $I=K,K+1,K+2,\dots$
+A typical example is $^{168}$Er (Fig.~\ref{fig:axrotor}a). Its ground-state band $0^+,2^+,4^+,\dots$ has $E(4^+)/E(2^+)=264/79.8=3.31$, close to the rigid-rotor value $10/3$. With $\hbar^2/2\mathcal J=E(2^+_1)/6=13.3$~keV the rotor formula reproduces the band to within a few per cent up to $I\approx10$. The measured $10^+$ lies at 1397~keV instead of 1463~keV, because $\mathcal J$ slowly increases with $I$ (centrifugal stretching, weakening of pairing). At about 0.8~MeV there is the $\gamma$ band with $K^\pi=2^+$ and all spins $2^+,3^+,4^+,5^+,\dots$; with the same $\hbar^2/2\mathcal J$ its spacings are reproduced to within $\approx3\%$.
 
-Moreover, we can relate the intrinsic quadrupole moment and the laboratory one. For a quadrupole shape, the intrinsic quadrupole moment is
+The restriction to even $I$ for $K=0$ follows from the invariance of the intrinsic state under the rotation $\op{\mathcal R}_1(\pi)$ by $\pi$ about an axis perpendicular to $z'$, which is a symmetry of every reflection-symmetric shape (quadrupole, hexadecapole). A pear-shaped nucleus with a static octupole deformation $\beta_3\neq0$ is still axially symmetric, but $\op{\mathcal R}_1(\pi)$ turns it upside down, so the restriction disappears and the $K=0$ band contains \emph{all} $I=0,1,2,3,\dots$
+The intrinsic state is then not an eigenstate of parity either, because parity also flips the pear. It is, however, an eigenstate of the \emph{simplex} $\op S=\op P\,\op{\mathcal R}_1(\pi)^{-1}$, which is a reflection in a plane containing $z'$ and therefore a symmetry of the pear. For $K=0$ the rotational factor gives $\op{\mathcal R}_1(\pi)\to(-1)^I$, hence
 \[
-Q_0=\sqrt{\frac{16\pi}{5}}\,\frac{3}{4\pi}\,ZeR_0^2\,\beta,
+\pi=s\,(-1)^I,\qquad s=+1\ \text{(even-even)}:\qquad I^\pi=0^+,1^-,2^+,3^-,4^+,\dots,\qquad E=\frac{\hbar^2}{2\mathcal J}I(I+1),
 \]
-where $R_0$ is the radius of the corresponding sphere, and
+a single band with alternating parity, analogous to the rotational spectrum of a heteronuclear molecule (HCl), compared with only even $J$ for $^{16}$O$_2$. In odd-$A$ nuclei ($K\neq0$, $s=\pm i$) the same symmetry breaking produces \emph{parity doublets}: two nearly degenerate states $I^+$ and $I^-$ for each spin.
+
+The best examples are found around $^{224}$Ra (Fig.~\ref{fig:axrotor}b). The negative-parity states $1^-$, $3^-$, $5^-$, \dots{} are interleaved with the ground-state band, but at low spin they lie higher than the rigid pear predicts (the $1^-$ at 216~keV instead of $2\hbar^2/2\mathcal J\approx28$~keV). The reason is that the two orientations of the pear (``pointing up'' and ``pointing down'') are separated by a finite barrier in $\beta_3$, and tunnelling through it splits the parity-projected states. A convenient measure is the parity splitting
 \[
-B(E2,I_i\to I_f)=\frac{5}{16\pi}\,Q_0^2\,\big(I_iK\,20\big|I_fK\big)^2 .
+\delta E(I)=E(I^-)-\tfrac12\big[E\big((I-1)^+\big)+E\big((I+1)^+\big)\big],\qquad I\ \text{odd},
 \]
-In order to measure the sign of $Q_0$ we need to measure the spectroscopic quadrupole moment
+which vanishes for a rigid pear. In $^{224}$Ra it falls from 174~keV at $I=1$ to zero at $I\approx9$; from there on the two parities form one $I(I+1)$ sequence (Fig.~\ref{fig:axrotor}c,d), so rotation stabilizes the octupole deformation. In $^{226}$Ra and $^{228}$Th the same happens at higher spin. In $^{232}$Th and $^{238}$U, on the other hand, $\delta E\approx0.6$--0.7~MeV changes only slowly: the negative-parity states form a separate $K^\pi=0^-$ band built on an octupole \emph{vibration} ($\hbar\omega_3\approx0.7$~MeV), not a static pear shape. Transitions between the two parity sequences are fast $E3$ and also enhanced $E1$ transitions. The $E1$ enhancement comes from the intrinsic dipole moment $D_0$ that a pear acquires because its centres of charge and mass do not coincide. For $^{224}$Ra, Coulomb excitation gives $B(E3;3^-\to0^+)\approx42$~W.u. (Gaffney et al., Nature 497, 199 (2013)).
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.95\linewidth]{axial_rotor_spectra.png}
+\caption{Experimental spectra of axially symmetric rotors (ENSDF). (a) $^{168}$Er: ground-state band ($K^\pi=0^+$, even $I$ only) and $\gamma$ band ($K^\pi=2^+$, all $I\ge2$), compared with the rotor formula with $\hbar^2/2\mathcal J=E(2^+_1)/6$. (b) $^{224}$Ra: positive-parity (even $I$) and negative-parity (odd $I$) states, compared with a rigid pear, $I^\pi=0^+,1^-,2^+,\dots$ with the same $\hbar^2/2\mathcal J$; dashed levels have tentative spin assignments. (c) $E$ versus $I(I+1)$; dotted lines show $E(2^+_1)\,I(I+1)/6$. (d) Parity splitting $\delta E(I)$ along the Ra--Th--U chain: $\delta E\to0$ for a static pear shape ($^{224,226}$Ra) and $\delta E\approx\hbar\omega_3$ for octupole vibrations ($^{232}$Th, $^{238}$U). Lowest level of each $I^\pi$ taken.}
+\label{fig:axrotor}
+\end{figure}
+
+\subsection{E2 transitions and quadrupole moments in rotational bands}
+The knowledge of the collective wave function allows us to calculate the strong intraband transitions ($I+2\xrightarrow{E2}I\to\dots$).
+
+\paragraph{The $E2$ operator of a rigid rotor.}
+To the lowest order (see the $E2$ transitions in the vibrational model) the transition operator of a uniformly charged drop with the charge density $\rho=3Ze/(4\pi R_0^3)$ is
 \[
-Q_{IMK}\equiv\braket{IMK|\op Q_{33}|IMK},\qquad Q_{\rm lab}\equiv\braket{IIK|\op Q_{33}|IIK}.
+\op{\mathcal M}^E_{2\mu}=\rho R_0^5\,\alpha_{2\mu}=\frac{3ZeR_0^2}{4\pi}\,\alpha_{2\mu}.
 \]
-One can easily derive
+The laboratory variables are expressed through the intrinsic ones and the Euler angles $\Omega\equiv(\vartheta_1,\vartheta_2,\vartheta_3)$ by inverting $\alpha'_{2\nu}=\sum_\mu D^2_{\mu\nu}(\Omega)\,\alpha_{2\mu}$ (unitarity of $D$):
+\[
+\alpha_{2\mu}=\sum_\nu D^{2*}_{\mu\nu}(\Omega)\,\alpha'_{2\nu}.
+\]
+For the rigid axially symmetric rotor the deformation is frozen, $\alpha'_{20}=\beta$, $\alpha'_{2\pm1}=\alpha'_{2\pm2}=0$ ($\gamma=0$), and only the orientation $\Omega$ is a dynamical variable:
+\[
+\op{\mathcal M}^E_{2\mu}=\frac{3ZeR_0^2}{4\pi}\,\beta\,D^{2*}_{\mu0}(\Omega)=\sqrt{\frac{5}{16\pi}}\,Q_0\,D^{2*}_{\mu0}(\Omega),
+\qquad
+Q_0=\sqrt{\frac{16\pi}{5}}\,\frac{3}{4\pi}\,ZeR_0^2\,\beta .
+\]
+Here $Q_0$ is the \textbf{intrinsic quadrupole moment}, i.e.\ the quadrupole moment measured in the body-fixed frame,
+$Q_0=\int\rho\,(3z'^2-r^2)\,\ud^3r=\sqrt{16\pi/5}\int\rho\,r^2Y_{20}(\vartheta')\,\ud^3r=\sqrt{16\pi/5}\;\frac{3ZeR_0^2}{4\pi}\,\alpha'_{20}$, where $R_0$ is the radius of the corresponding sphere.
+
+\paragraph{Matrix elements between rotor states.}
+The normalized rotor wave functions are (normalization from the orthogonality of the $D$ functions above)
+\[
+\phi_{IMK}(\Omega)=\sqrt{\frac{2I+1}{8\pi^2}}\,D^{I*}_{MK}(\Omega),
+\]
+so that
+\[
+\braket{I_fM_fK|\op{\mathcal M}^E_{2\mu}|I_iM_iK}=\sqrt{\frac{5}{16\pi}}\,Q_0\,\frac{\sqrt{(2I_i+1)(2I_f+1)}}{8\pi^2}\int\ud\Omega\;D^{I_f}_{M_fK}\,D^{2*}_{\mu0}\,D^{I_i*}_{M_iK}.
+\]
+The product of two $D$ functions can be coupled with the Clebsch--Gordan series (both the $M$ and the $K$ indices are coupled),
+\[
+D^{2}_{\mu0}\,D^{I_i}_{M_iK}=\sum_I\big(I_iM_i\,2\mu\big|IM\big)\big(I_iK\,20\big|IK\big)\,D^{I}_{MK},\qquad M=M_i+\mu,
+\]
+and the orthogonality of the $D$ functions then picks $I=I_f$:
+\[
+\int\ud\Omega\;D^{I_f}_{M_fK}\,\big(D^{2}_{\mu0}D^{I_i}_{M_iK}\big)^*=\frac{8\pi^2}{2I_f+1}\,\big(I_iM_i\,2\mu\big|I_fM_f\big)\big(I_iK\,20\big|I_fK\big).
+\]
+Hence
+\[
+\braket{I_fM_fK|\op{\mathcal M}^E_{2\mu}|I_iM_iK}=\sqrt{\frac{5}{16\pi}}\,Q_0\,\sqrt{\frac{2I_i+1}{2I_f+1}}\;\big(I_iM_i\,2\mu\big|I_fM_f\big)\big(I_iK\,20\big|I_fK\big).
+\]
+The first Clebsch--Gordan coefficient carries the whole $M$ dependence. Comparing with the Wigner--Eckart theorem $\braket{f|\op{\mathcal M}^E_{2\mu}|i}=(2I_f+1)^{-1/2}\big(I_iM_i\,2\mu\big|I_fM_f\big)\braket{f\|\op{\mathcal M}^E_2\|i}$ we read off the reduced matrix element
+\[
+\braket{I_fK\|\op{\mathcal M}^E_2\|I_iK}=\sqrt{\frac{5}{16\pi}}\,Q_0\,\sqrt{2I_i+1}\,\big(I_iK\,20\big|I_fK\big),
+\]
+and therefore
+\[
+\begin{aligned}
+B(E2,I_i\to I_f)&=\frac{\big|\braket{I_fK\|\op{\mathcal M}^E_2\|I_iK}\big|^2}{2I_i+1}
+=\frac{5}{16\pi}\,Q_0^2\,\big(I_iK\,20\big|I_fK\big)^2\\
+&=\Big(\frac{3ZeR_0^2}{4\pi}\Big)^2\beta^2\,\big(I_iK\,20\big|I_fK\big)^2 .
+\end{aligned}
+\]
+For $K\neq0$ the symmetrized wave function $\sqrt{(2I+1)/16\pi^2}\,\big[D^{I*}_{MK}+(-1)^ID^{I*}_{M\,-K}\big]$ gives the same result: each of the two diagonal terms contributes one half, and the cross terms contain $\big(I_i\,{\mp K}\,20\big|I_f\,{\pm K}\big)=0$, because $D^{2*}_{\mu0}$ does not change $K$.
+
+$B(E2)$ is proportional to $\beta^2$ $\Rightarrow$ this is how we can extract $|\beta|$ from the intensities of $E2$ transitions. The whole spin dependence within the band is given by a Clebsch--Gordan coefficient. For the ground-state band ($K=0$), with $\big(I0\,20\big|I{-}2\,0\big)^2=\frac{3I(I-1)}{2(2I-1)(2I+1)}$,
+\[
+B(E2,I\to I-2)=\frac{5}{16\pi}\,Q_0^2\,\frac{3I(I-1)}{2(2I-1)(2I+1)},
+\]
+\[
+B(E2,2^+\to0^+)=\frac{Q_0^2}{16\pi},\qquad
+\frac{B(E2,4^+\to2^+)}{B(E2,2^+\to0^+)}=\frac{10}{7},
+\]
+and the ratio $B(E2,I\to I-2)/B(E2,2^+\to0^+)$ grows to $15/8$ for $I\to\infty$.
+\emph{Example:} in $^{168}$Er, $B(E2,2^+_1\to0^+_1)=213$~W.u.\ $=1.17\times10^4\,e^2$fm$^4$ (ENSDF; 1~W.u.\ $=55.1\,e^2$fm$^4$ for $A=168$), which gives $Q_0=\sqrt{16\pi B(E2)}=7.7\,e$b and $\beta=0.34$. The measured ratios $B(E2,I\to I-2)/B(E2,2^+\to0^+)=1.50,\ 1.99,\ 1.66,\ 1.45$ for $I=4,6,8,10$ (ENSDF) scatter around the rotor values $1.43,\ 1.57,\ 1.65,\ 1.69$; the lifetimes of the higher-spin states are known less precisely.
+
+\paragraph{Spectroscopic (laboratory) quadrupole moment.}
+$B(E2)$ determines only $|Q_0|$. In order to measure the sign of $Q_0$ we need to measure the spectroscopic quadrupole moment, i.e.\ the expectation value of $\op Q_{33}=\sum_pe\,(3z_p^2-r_p^2)=\sqrt{16\pi/5}\;\op{\mathcal M}^E_{20}$ in the laboratory frame,
+\[
+Q_{IMK}\equiv\braket{IMK|\op Q_{33}|IMK},\qquad Q_{\rm lab}\equiv Q_{IIK}=\braket{IIK|\op Q_{33}|IIK}
+\]
+(the state with the maximal projection $M=I$). It follows from the matrix element derived above with $I_f=I_i=I$, $\mu=0$:
+\[
+Q_{IMK}=\sqrt{\frac{16\pi}{5}}\,\braket{IMK|\op{\mathcal M}^E_{20}|IMK}=Q_0\,\big(IM\,20\big|IM\big)\big(IK\,20\big|IK\big).
+\]
+With $\big(IM\,20\big|IM\big)=\dfrac{3M^2-I(I+1)}{\sqrt{I(I+1)(2I-1)(2I+3)}}$ we get
+\[
+Q_{IMK}=Q_0\,\frac{\big[3M^2-I(I+1)\big]\big[3K^2-I(I+1)\big]}{I(I+1)(2I-1)(2I+3)},
+\]
+and for $M=I$ the factor $3I^2-I(I+1)=I(2I-1)$ cancels:
 \[
 \underbrace{Q_{IIK}}_{\text{laboratory}}=\underbrace{Q_0}_{\text{intrinsic}}\,\frac{3K^2-I(I+1)}{(I+1)(2I+3)} .
 \]
+The two Clebsch--Gordan coefficients are two successive projections: of the intrinsic moment (along $z'$) onto the angular momentum $\vec I$, and of $\vec I$ onto the laboratory $z$ axis. Semiclassically $\big(IK\,20\big|IK\big)\approx P_2(\cos\theta)$ with $\cos\theta=K/\sqrt{I(I+1)}$. Two limits are instructive:
+\begin{itemize}
+\item $K=I$ ($\vec I$ nearly along the symmetry axis): $Q_{III}=Q_0\,\frac{I(2I-1)}{(I+1)(2I+3)}\to Q_0$ for $I\to\infty$;
+\item $K=0$ (collective rotation about an axis perpendicular to $z'$): $Q_{II0}=-Q_0\,\frac{I}{2I+3}\to-\frac12Q_0$. A prolate body rotating about a perpendicular axis sweeps out, on time average, an oblate disc.
+\end{itemize}
 We can measure $Q_{IIK}\to Q_0\to\beta$ --- the ``experimental'' quadrupole deformation.
 Note that for $K=0$, $I=0$: $Q_{IIK}=0$ $\Rightarrow$ we have to measure it for excited states of even-even nuclei.
 
@@ -2586,12 +2721,30 @@ with the irrotational moments of inertia
 \]
 For a deep minimum at the deformation $\beta=\beta_0$ and $\gamma=0^\circ$, corresponding to an axially symmetric ground-state deformation, we can simplify the Hamiltonian:
 \begin{center}
-\begin{tikzpicture}[scale=0.9]
-\draw[->] (0,0) -- (4,0) node[right]{$\beta$};
-\draw[->] (0,0) -- (60:3.5);
-\foreach \r in {0.25,0.5,0.8} \draw (2.5+\r,0) arc (0:180:\r cm and 0.7*\r cm);
-\fill (2.5,0) circle (2pt) node[below]{$\beta_0$};
-\draw[->] (2.5,0.6) arc (90:120:0.8) node[above]{$\gamma$};
+\definecolor{nucfill}{rgb}{0.62,0.72,0.90}\definecolor{nucax}{HTML}{2166AC}\definecolor{angmom}{HTML}{B2182B}
+\begin{tikzpicture}[scale=1.15,>=stealth]
+% sextant 0 <= gamma <= 60 deg with beta = const arcs and gamma = const rays
+\fill[gray!6] (0,0) -- (4.2,0) arc[start angle=0,end angle=60,radius=4.2] -- cycle;
+\foreach \b in {1,2,3,4} \draw[gray!35,thin] (\b,0) arc[start angle=0,end angle=60,radius=\b];
+\foreach \g in {20,40} {\draw[gray!35,thin] (0,0) -- (\g:4.2); \node[gray!60!black,font=\scriptsize] at (\g:4.45) {$\g^\circ$};}
+% potential V(beta,gamma): nested contours around the minimum (beta_0, 0)
+\foreach \r/\c in {1.35/12,1.08/24,0.81/40,0.54/60,0.27/85}
+  \fill[nucfill!\c!white] (2.6+\r,0) arc[start angle=0,end angle=180,x radius=\r,y radius=0.8*\r] -- cycle;
+\foreach \r in {1.35,1.08,0.81,0.54,0.27}
+  \draw[nucax!70,thin] (2.6+\r,0) arc[start angle=0,end angle=180,x radius=\r,y radius=0.8*\r];
+% axes
+\draw[->,thick] (0,0) -- (4.7,0) node[right]{$\beta$\quad\small($\gamma=0^\circ$, prolate)};
+\draw[->,thick] (0,0) -- (60:4.7) node[above]{\small $\gamma=60^\circ$ (oblate)};
+\draw[->] (0.9,0) arc[start angle=0,end angle=60,radius=0.9];
+\node at (30:1.15) {$\gamma$};
+% minimum and the two vibrational modes
+\draw[<->,angmom,very thick] (1.95,0) -- (3.25,0);
+\draw[<->,angmom,very thick] (0:2.6) arc[start angle=0,end angle=17,radius=2.6];
+\fill[angmom] (2.6,0) circle (2.2pt);
+\node[below=3pt] at (2.6,0) {$\beta_0$};
+\node[angmom,font=\small,below] at (3.55,-0.02) {$\beta$ vibr.};
+\node[angmom,font=\small,left] at (2.42,0.82) {$\gamma$ vibr.};
+\draw[nucax!70,thin] (3.6,0.75) -- (4.35,1.25) node[right,nucax,font=\small]{$V(\beta,\gamma)$};
 \end{tikzpicture}
 \end{center}
 \begin{enumerate}
@@ -2641,24 +2794,34 @@ n_\beta=0,1,2,\dots,\qquad n_\gamma=0,1,2,\dots,\qquad K=0,2,4,\dots
 \]
 The spectrum $\Rightarrow$ rotational bands superimposed on vibrational band-heads ($K=0,2,4,\dots$, $n_\beta=0,1,2,\dots$, $n_\gamma=0,1,2,\dots$):
 \begin{center}
-\begin{tikzpicture}[xscale=2.3,yscale=0.6]
-% a = hbar^2/2J0 (scaled), band head energies: g.s. 0, gamma: 1*w_g, beta: w_b, ...
+\definecolor{gsb}{HTML}{2166AC}\definecolor{gamb}{HTML}{1B7837}\definecolor{betb}{HTML}{762A83}
+\begin{tikzpicture}[xscale=2.25,yscale=0.62,>=stealth]
+% a = hbar^2/2J0 (scaled); band-head energies: hbar omega_gamma = \wg, hbar omega_beta = \wb
 \def\a{0.12}
 \def\wg{3.0}
 \def\wb{4.2}
-\newcommand{\band}[5]{% x, head energy, K, list of I, label
+\newcommand{\band}[6]{% x, head energy, K, list of I, colour, label
+  \draw[#5!60,densely dotted] (-0.25,#2) -- (#1,#2);
   \foreach \I in {#4} {
     \pgfmathsetmacro{\E}{#2+\a*(\I*(\I+1)-#3*#3)}
-    \draw (#1,\E) -- (#1+0.6,\E) node[right,font=\scriptsize]{$\I^+$};
+    \draw[#5,line width=1.3pt] (#1,\E) -- (#1+0.62,\E) node[right,font=\scriptsize,black]{$\I^+$};
   }
-  \node[below,align=center,font=\scriptsize] at (#1+0.3,-0.4) {#5};
+  \node[below,align=center,font=\scriptsize,#5] at (#1+0.31,-0.45) {#6};
 }
-\band{0}{0}{0}{0,2,4,6}{g.s.\ band\\$K=0$}
-\band{1.1}{\wg}{2}{2,3,4,5}{$\gamma$ band\\$K=2$, $n_\gamma=0$\\$\hbar\omega_\gamma$}
-\band{2.2}{\wb}{0}{0,2,4}{$\beta$ band\\$n_\beta=1$, $K=0$\\$\hbar\omega_\beta$}
-\band{3.3}{2*\wg}{4}{4,5,6}{2nd $\gamma$ band\\$K=4$, $n_\gamma=0$\\$2\hbar\omega_\gamma$}
-\band{4.4}{2*\wg}{0}{0,2,4,6}{3rd $\gamma$ band\\$n_\gamma=1$, $K=0$\\$2\hbar\omega_\gamma$}
-\band{5.5}{2*\wb}{0}{0,2,4}{2nd $\beta$ band\\$n_\beta=2$, $K=0$\\$2\hbar\omega_\beta$}
+% energy axis
+\draw[->,gray!70!black] (-0.25,-0.3) -- (-0.25,11.3) node[above,black]{$E$};
+\foreach \y/\t in {0/0,\wg/\hbar\omega_\gamma,\wb/\hbar\omega_\beta,2*\wg/2\hbar\omega_\gamma,2*\wb/2\hbar\omega_\beta}
+  {\draw[gray!70!black] (-0.29,\y) -- (-0.21,\y); \node[left,font=\scriptsize] at (-0.29,\y) {$\t$};}
+\band{0}{0}{0}{0,2,4,6}{gsb}{g.s.\ band\\$K=0$}
+\band{1.1}{\wg}{2}{2,3,4,5}{gamb}{$\gamma$ band\\$K=2$, $n_\gamma=0$}
+\band{2.2}{\wb}{0}{0,2,4}{betb}{$\beta$ band\\$n_\beta=1$, $K=0$}
+\band{3.3}{2*\wg}{4}{4,5,6}{gamb}{2nd $\gamma$ band\\$K=4$, $n_\gamma=0$}
+\band{4.4}{2*\wg}{0}{0,2,4,6}{gamb}{3rd $\gamma$ band\\$n_\gamma=1$, $K=0$}
+\band{5.5}{2*\wb}{0}{0,2,4}{betb}{2nd $\beta$ band\\$n_\beta=2$, $K=0$}
+% intraband E2 cascade in the ground-state band
+\node[gsb,font=\scriptsize,left] at (0.14,3.7) {$E2$};
+\foreach \Ii/\If in {6/4,4/2,2/0}
+  \draw[->,gsb!70,thin] ({0.13+0.06*(6-\Ii)},{\a*\Ii*(\Ii+1)}) -- ({0.13+0.06*(6-\Ii)},{\a*\If*(\If+1)});
 \end{tikzpicture}
 \end{center}
 (The figure is schematic; the vertical scale is arbitrary.)
