@@ -402,6 +402,11 @@ INPUT ./axial_rotor_spectra.png
 INPUT ./axial_rotor_spectra.png
 INPUT ./axial_rotor_spectra.png
 INPUT ./axial_rotor_spectra.png
+INPUT ./beta_gamma_bands.png
+INPUT ./beta_gamma_bands.png
+INPUT ./beta_gamma_bands.png
+INPUT ./beta_gamma_bands.png
+INPUT ./beta_gamma_bands.png
 INPUT NJSF064_block2_expanded.aux
 INPUT ./NJSF064_block2_expanded.out
 INPUT ./NJSF064_block2_expanded.out

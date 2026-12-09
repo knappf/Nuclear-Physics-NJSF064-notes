@@ -2692,7 +2692,7 @@ Let us discuss the limiting case of Bohr Hamiltonian, when the nucleus is rigidl
 =\frac12\Big(\frac{\op{\vec I}'^2}{\mathcal J}+\Big(\frac{1}{\mathcal J_3}-\frac1{\mathcal J}\Big)\op I'^2_3\Big),
 \]
 where $\op{\vec I}'^2=\op{\vec I}^2$ is invariant.
-One can find the explicit expression of $\op I'_i$ in terms of $(\vartheta_1,\vartheta_2,\vartheta_3)$ and find the eigenvalues and eigenstates of $\op H_{\rm rot}$:
+One can find the explicit expression of $\op I'_i$ in terms of $(\vartheta_1,\vartheta_2,\vartheta_3)$. Because commutation relations $[H_{\rm rot},\op I'_3]=0,[H_{\rm rot},\op I_3]=0,[H_{\rm rot},\op{\vec I}^2]=0$ hold, one can find the eigenvalues and eigenstates of $\op H_{\rm rot}$, wchih are simulataneously eigenstates of $\op{\vec I}^2$, $\op I_3$ and $\op I'_3$:
 \[
 \op H_{\rm rot}\ket{MKI}=E_{\rm rot}\ket{MKI},\qquad
 \op{\vec I}^2\ket{MKI}=\hbar^2I(I+1)\ket{MKI},
@@ -2705,6 +2705,27 @@ One can find the explicit expression of $\op I'_i$ in terms of $(\vartheta_1,\va
 E_{\rm rot}=\frac{\hbar^2}{2}\Big[\frac{I(I+1)}{\mathcal J}+\Big(\frac{1}{\mathcal J_3}-\frac1{\mathcal J}\Big)K^2\Big],
 \]
 where $M$ is the projection of the angular momentum onto the laboratory $z$ axis and $K$ the projection onto the body-fixed $z'$ axis.
+
+It turns out that in the representation of Euler angles
+\[
+\braket{\vartheta_1\vartheta_2\vartheta_3|IMK}\equiv\phi_{IMK}=N\,D^{I*}_{MK}(\vartheta_1,\vartheta_2,\vartheta_3),
+\]
+with the Wigner rotation matrices
+\[
+D^I_{MK}(\vartheta_1,\vartheta_2,\vartheta_3)=\braket{IM|\op{\mathcal R}(\vartheta_1,\vartheta_2,\vartheta_3)|IK},
+\]
+\[
+\op{\mathcal R}(\vartheta_1,\vartheta_2,\vartheta_3)=\op{\mathcal R}_z(\vartheta_1)\op{\mathcal R}_y(\vartheta_2)\op{\mathcal R}_z(\vartheta_3)
+=\op{\mathcal R}_{z'}(\vartheta_3)\op{\mathcal R}_{y'}(\vartheta_2)\op{\mathcal R}_z(\vartheta_1),
+\]
+\[
+D^I_{MK}(\vartheta_1,\vartheta_2,\vartheta_3)=\braket{IM|e^{-i\vartheta_1\op I_3}e^{-i\vartheta_2\op I_2}e^{-i\vartheta_3\op I_3}|IK}.
+\]
+The Wigner $D$ functions fulfil
+\[
+\int_0^{2\pi}\ud\vartheta_3\int_0^\pi\ud\vartheta_2\sin\vartheta_2\int_0^{2\pi}\ud\vartheta_1\;D^{I*}_{MK}\,D^{I'}_{M'K'}=\frac{8\pi^2}{2I+1}\,\delta_{II'}\delta_{MM'}\delta_{KK'} .
+\]
+
 \begin{center}
 \definecolor{nucfill}{rgb}{0.62,0.72,0.90}\definecolor{nucax}{HTML}{2166AC}\definecolor{angmom}{HTML}{B2182B}
 \begin{tikzpicture}[scale=1.0,>=stealth]
@@ -2729,9 +2750,9 @@ where $M$ is the projection of the angular momentum onto the laboratory $z$ axis
 \fill (0,0) circle (1.2pt);
 \end{tikzpicture}
 \end{center}
-From the expression for $E_{\rm rot}$ we see that for each $K$ we have $E_{\rm rot}\sim I(I+1)$ $\to$ \textbf{rotational band}.
-For the ground state of even-even nuclei $I_{\rm g.s.}=0^+$ $\Rightarrow$ $K=0$ $\Rightarrow$ ground-state band.
-Moreover, the wave function has a symmetry with respect to rotation around any axis perpendicular to $z'$.
+From the expression for $E_{\rm rot}$ we see that for each $K$ we have sequnce of energies $E_{\rm rot}\sim I(I+1)$ forming so called \textbf{rotational band}.
+For the ground state of even-even nuclei $I_{\rm g.s.}=0^+$, and therefore $K=0$ corresponds to the ground-state band.
+Moreover, if we assume axially symmetric quadrupole deformation, the wave function has a symmetry with respect to rotation around any axis perpendicular to axis of symmetry,  $z'$.
 \begin{center}
 \definecolor{nucfill}{rgb}{0.62,0.72,0.90}\definecolor{nucax}{HTML}{2166AC}\definecolor{angmom}{HTML}{B2182B}
 \begin{tikzpicture}[scale=0.85,>=stealth]
@@ -2746,9 +2767,9 @@ Moreover, the wave function has a symmetry with respect to rotation around any a
 \fill (0,0) circle (1.2pt);
 \end{tikzpicture}
 \end{center}
-One can show that this leads to wave functions of the form
+Therefore, solutions corresponding to $K$ and $-K$ are physically equivalent, and the wave function must be symmetrized with respect to this transformation. From the properties of the Wigner $D$ functions one finds that such symmetrization leads to the following wave function
 \[
-\sim\Big[\ket{IMK}+(-1)^I\ket{IM\,{-K}}\Big]
+\sim\Big[\ket{IMK}+(-1)^{I+K}\ket{IM\,{-K}}\Big]
 \]
 $\Rightarrow$ for $K=0$ only even $I$ are allowed $\Rightarrow$ the ground-state band of even-even well-deformed nuclei:
 \begin{center}
@@ -2774,55 +2795,32 @@ E_{\rm rot}=\frac{\hbar^2}{2}\,\frac{I(I+1)}{\mathcal J},\qquad
 %--- expanded text ---
 In the rare-earth region, $\hbar^2/2\mathcal J\approx15$~keV, so that $E_{2^+_1}\approx6\hbar^2/2\mathcal J\approx90$~keV. At higher spins, deviations from the $I(I+1)$ rule are observed (centrifugal stretching, band crossings related to the breaking of nucleon pairs, ``backbending'').
 
-It turns out that in the representation of Euler angles
-\[
-\braket{\vartheta_1\vartheta_2\vartheta_3|IMK}\equiv\phi_{IMK}=N\,D^{I*}_{MK}(\vartheta_1,\vartheta_2,\vartheta_3),
-\]
-with the Wigner rotation matrices
-\[
-D^I_{MK}(\vartheta_1,\vartheta_2,\vartheta_3)=\braket{IM|\op{\mathcal R}(\vartheta_1,\vartheta_2,\vartheta_3)|IK},
-\]
-\[
-\op{\mathcal R}(\vartheta_1,\vartheta_2,\vartheta_3)=\op{\mathcal R}_z(\vartheta_1)\op{\mathcal R}_y(\vartheta_2)\op{\mathcal R}_z(\vartheta_3)
-=\op{\mathcal R}_{z'}(\vartheta_3)\op{\mathcal R}_{y'}(\vartheta_2)\op{\mathcal R}_z(\vartheta_1),
-\]
-\[
-D^I_{MK}(\vartheta_1,\vartheta_2,\vartheta_3)=\braket{IM|e^{-i\vartheta_1\op I_3}e^{-i\vartheta_2\op I_2}e^{-i\vartheta_3\op I_3}|IK}.
-\]
-The Wigner $D$ functions fulfil
-\[
-\int_0^{2\pi}\ud\vartheta_3\int_0^\pi\ud\vartheta_2\sin\vartheta_2\int_0^{2\pi}\ud\vartheta_1\;D^{I*}_{MK}\,D^{I'}_{M'K'}=\frac{8\pi^2}{2I+1}\,\delta_{II'}\delta_{MM'}\delta_{KK'} .
-\]
 
 
 \paragraph{Experimental rotational spectra: quadrupole versus octupole (pear) shapes.}
 For $K\neq0$ the two terms $\ket{IMK}$ and $\ket{IM\,{-K}}$ are different, so the symmetrization does not remove any state and all $I\ge K$ occur: $I=K,K+1,K+2,\dots$
 A typical example is $^{168}$Er (Fig.~\ref{fig:axrotor}a). Its ground-state band $0^+,2^+,4^+,\dots$ has $E(4^+)/E(2^+)=264/79.8=3.31$, close to the rigid-rotor value $10/3$. With $\hbar^2/2\mathcal J=E(2^+_1)/6=13.3$~keV the rotor formula reproduces the band to within a few per cent up to $I\approx10$. The measured $10^+$ lies at 1397~keV instead of 1463~keV, because $\mathcal J$ slowly increases with $I$ (centrifugal stretching, weakening of pairing). At about 0.8~MeV there is the $\gamma$ band with $K^\pi=2^+$ and all spins $2^+,3^+,4^+,5^+,\dots$; with the same $\hbar^2/2\mathcal J$ its spacings are reproduced to within $\approx3\%$.
 
-The restriction to even $I$ for $K=0$ follows from the invariance of the intrinsic state under the rotation $\op{\mathcal R}_1(\pi)$ by $\pi$ about an axis perpendicular to $z'$, which is a symmetry of every reflection-symmetric shape (quadrupole, hexadecapole). A pear-shaped nucleus with a static octupole deformation $\beta_3\neq0$ is still axially symmetric, but $\op{\mathcal R}_1(\pi)$ turns it upside down, so the restriction disappears and the $K=0$ band contains \emph{all} $I=0,1,2,3,\dots$
-The intrinsic state is then not an eigenstate of parity either, because parity also flips the pear. It is, however, an eigenstate of the \emph{simplex} $\op S=\op P\,\op{\mathcal R}_1(\pi)^{-1}$, which is a reflection in a plane containing $z'$ and therefore a symmetry of the pear. For $K=0$ the rotational factor gives $\op{\mathcal R}_1(\pi)\to(-1)^I$, hence
+The restriction to even $I$ for $K=0$ follows from the invariance of the intrinsic state under the rotation $\op{\mathcal R}_1(\pi)$ by $\pi$ about an axis perpendicular to $z'$, which is a symmetry of every reflection-symmetric shape (quadrupole, hexadecapole). A pear-shaped nucleus with a static octupole deformation can still be axially symmetric, but $\op{\mathcal R}_1(\pi)$ turns it upside down, so the restriction disappears and the $K=0$ band contains \emph{all} $I=0,1,2,3,\dots$
+The intrinsic state is then not an eigenstate of parity either, because parity also flips the pear.  For $K=0$ the rotational band of pear-shaped axially symmetric body is given by sequense of states with alternating parity. 
 \[
-\pi=s\,(-1)^I,\qquad s=+1\ \text{(even-even)}:\qquad I^\pi=0^+,1^-,2^+,3^-,4^+,\dots,\qquad E=\frac{\hbar^2}{2\mathcal J}I(I+1),
+\pi=(-1)^I, \qquad I^\pi=0^+,1^-,2^+,3^-,4^+,\dots,\qquad E=\frac{\hbar^2}{2\mathcal J}I(I+1).
 \]
-a single band with alternating parity, analogous to the rotational spectrum of a heteronuclear molecule (HCl), compared with only even $J$ for $^{16}$O$_2$. In odd-$A$ nuclei ($K\neq0$, $s=\pm i$) the same symmetry breaking produces \emph{parity doublets}: two nearly degenerate states $I^+$ and $I^-$ for each spin.
+The situation is analogous to rotational spectrum of a heteronuclear molecule (HCl), containing both even and odd $J$ values, compared with only even $J$ for $O_2$ molecule. 
 
-The best examples are found around $^{224}$Ra (Fig.~\ref{fig:axrotor}b). The negative-parity states $1^-$, $3^-$, $5^-$, \dots{} are interleaved with the ground-state band, but at low spin they lie higher than the rigid pear predicts (the $1^-$ at 216~keV instead of $2\hbar^2/2\mathcal J\approx28$~keV). The reason is that the two orientations of the pear (``pointing up'' and ``pointing down'') are separated by a finite barrier in $\beta_3$, and tunnelling through it splits the parity-projected states. A convenient measure is the parity splitting
-\[
-\delta E(I)=E(I^-)-\tfrac12\big[E\big((I-1)^+\big)+E\big((I+1)^+\big)\big],\qquad I\ \text{odd},
-\]
-which vanishes for a rigid pear. In $^{224}$Ra it falls from 174~keV at $I=1$ to zero at $I\approx9$; from there on the two parities form one $I(I+1)$ sequence (Fig.~\ref{fig:axrotor}c,d), so rotation stabilizes the octupole deformation. In $^{226}$Ra and $^{228}$Th the same happens at higher spin. In $^{232}$Th and $^{238}$U, on the other hand, $\delta E\approx0.6$--0.7~MeV changes only slowly: the negative-parity states form a separate $K^\pi=0^-$ band built on an octupole \emph{vibration} ($\hbar\omega_3\approx0.7$~MeV), not a static pear shape. Transitions between the two parity sequences are fast $E3$ and also enhanced $E1$ transitions. The $E1$ enhancement comes from the intrinsic dipole moment $D_0$ that a pear acquires because its centres of charge and mass do not coincide. For $^{224}$Ra, Coulomb excitation gives $B(E3;3^-\to0^+)\approx42$~W.u. (Gaffney et al., Nature 497, 199 (2013)).
-
+Contrary to quadrupole deformation, static octupole deformation is rather rare in 
+nuclei. The best examples are found around $^{224}$Ra (Fig.~\ref{fig:axrotor}b). The negative-parity states $1^-$, $3^-$, $5^-$, \dots{} are interleaved with the ground-state band, but at low spin they lie higher than the rigid pear predicts (the $1^-$ at 216~keV instead of $2\hbar^2/2\mathcal J\approx28$~keV). The reason is that the two orientations of the pear (``pointing up'' and ``pointing down'') are separated by a finite barrier and tunnelling through it splits the parity-projected states (see Gaffney et al., Nature 497, 199 (2013)).   
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.95\linewidth]{axial_rotor_spectra.png}
-\caption{Experimental spectra of axially symmetric rotors (ENSDF). (a) $^{168}$Er: ground-state band ($K^\pi=0^+$, even $I$ only) and $\gamma$ band ($K^\pi=2^+$, all $I\ge2$), compared with the rotor formula with $\hbar^2/2\mathcal J=E(2^+_1)/6$. (b) $^{224}$Ra: positive-parity (even $I$) and negative-parity (odd $I$) states, compared with a rigid pear, $I^\pi=0^+,1^-,2^+,\dots$ with the same $\hbar^2/2\mathcal J$; dashed levels have tentative spin assignments. (c) $E$ versus $I(I+1)$; dotted lines show $E(2^+_1)\,I(I+1)/6$. (d) Parity splitting $\delta E(I)$ along the Ra--Th--U chain: $\delta E\to0$ for a static pear shape ($^{224,226}$Ra) and $\delta E\approx\hbar\omega_3$ for octupole vibrations ($^{232}$Th, $^{238}$U). Lowest level of each $I^\pi$ taken.}
+\caption{Experimental spectra of axially symmetric rotors (ENSDF). (a) $^{168}$Er: ground-state band ($K^\pi=0^+$, even $I$ only) and $\gamma$ band ($K^\pi=2^+$, all $I\ge2$), compared with the rotor formula with $\hbar^2/2\mathcal J=E(2^+_1)/6$. (b) $^{224}$Ra: positive-parity (even $I$) and negative-parity (odd $I$) states, compared with a rigid pear, $I^\pi=0^+,1^-,2^+,\dots$ with the same $\hbar^2/2\mathcal J$; the lowest level of each $I^\pi$ is shown; dashed levels have tentative spin assignments.}
 \label{fig:axrotor}
 \end{figure}
 
-\subsection{E2 transitions and quadrupole moments in rotational bands}
-The knowledge of the collective wave function allows us to calculate the strong intraband transitions ($I+2\xrightarrow{E2}I\to\dots$).
+\paragraph{E2 transitions and quadrupole moments in rotational bands:}
+\par
+It is instructive to calculate the $E2$ transition probabilities and quadrupole moments in the rotational bands, within most simple, rigid-rotor model. The knowledge of the collective wave function allows makes this rather straightforward. 
 
-\paragraph{The $E2$ operator of a rigid rotor.}
 To the lowest order (see the $E2$ transitions in the vibrational model) the transition operator of a uniformly charged drop with the charge density $\rho=3Ze/(4\pi R_0^3)$ is
 \[
 \op{\mathcal M}^E_{2\mu}=\rho R_0^5\,\alpha_{2\mu}=\frac{3ZeR_0^2}{4\pi}\,\alpha_{2\mu}.
@@ -2840,7 +2838,6 @@ Q_0=\sqrt{\frac{16\pi}{5}}\,\frac{3}{4\pi}\,ZeR_0^2\,\beta .
 Here $Q_0$ is the \textbf{intrinsic quadrupole moment}, i.e.\ the quadrupole moment measured in the body-fixed frame,
 $Q_0=\int\rho\,(3z'^2-r^2)\,\ud^3r=\sqrt{16\pi/5}\int\rho\,r^2Y_{20}(\vartheta')\,\ud^3r=\sqrt{16\pi/5}\;\frac{3ZeR_0^2}{4\pi}\,\alpha'_{20}$, where $R_0$ is the radius of the corresponding sphere.
 
-\paragraph{Matrix elements between rotor states.}
 The normalized rotor wave functions are (normalization from the orthogonality of the $D$ functions above)
 \[
 \phi_{IMK}(\Omega)=\sqrt{\frac{2I+1}{8\pi^2}}\,D^{I*}_{MK}(\Omega),
@@ -2903,22 +2900,18 @@ and for $M=I$ the factor $3I^2-I(I+1)=I(2I-1)$ cancels:
 \[
 \underbrace{Q_{IIK}}_{\text{laboratory}}=\underbrace{Q_0}_{\text{intrinsic}}\,\frac{3K^2-I(I+1)}{(I+1)(2I+3)} .
 \]
-The two Clebsch--Gordan coefficients are two successive projections: of the intrinsic moment (along $z'$) onto the angular momentum $\vec I$, and of $\vec I$ onto the laboratory $z$ axis. Semiclassically $\big(IK\,20\big|IK\big)\approx P_2(\cos\theta)$ with $\cos\theta=K/\sqrt{I(I+1)}$. Two limits are instructive:
-\begin{itemize}
-\item $K=I$ ($\vec I$ nearly along the symmetry axis): $Q_{III}=Q_0\,\frac{I(2I-1)}{(I+1)(2I+3)}\to Q_0$ for $I\to\infty$;
-\item $K=0$ (collective rotation about an axis perpendicular to $z'$): $Q_{II0}=-Q_0\,\frac{I}{2I+3}\to-\frac12Q_0$. A prolate body rotating about a perpendicular axis sweeps out, on time average, an oblate disc.
-\end{itemize}
+%The two Clebsch--Gordan coefficients are two successive projections: of the intrinsic moment (along $z'$) onto the angular momentum $\vec I$, and of $\vec I$ onto the laboratory $z$ axis. Semiclassically $\big(IK\,20\big|IK\big)\approx P_2(\cos\theta)$ with $\cos\theta=K/\sqrt{I(I+1)}$. Two limits are instructive:
+%\begin{itemize}
+%\item $K=I$ ($\vec I$ nearly along the symmetry axis): $Q_{III}=Q_0\,\frac{I(2I-1)}{(I+1)(2I+3)}\to Q_0$ for $I\to\infty$;
+For $K=0$ (collective rotation about an axis perpendicular to $z'$) we obtain $Q_{II0}=-Q_0\,\frac{I}{2I+3}$. We see, that for a prolate nucleus ($Q_0>0$), the spectroscopic quadrupole moment in the laboratory frame is negative,and for an oblate nucleus ($Q_0<0$) it is positive. It is the simple consequence of tha fact, that the measured moment is a ``rotationally averaged'' projection of the intrinsic one.
 
-%--- expanded text ---
-For example, for the $2^+$ state of a $K=0$ band, $Q_{22K=0}=-\frac27Q_0$. A prolate nucleus ($Q_0>0$) therefore has a negative spectroscopic quadrupole moment in the laboratory frame: due to the rotation, the measured moment is a ``rotationally averaged'' projection of the intrinsic one.
-
-We can measure $Q_{IIK}\to Q_0\to\beta$ --- the ``experimental'' quadrupole deformation.
-Note that for $K=0$, $I=0$: $Q_{IIK}=0$ $\Rightarrow$ we have to measure it for excited states of even-even nuclei.
+From the measured $Q_{IIK}$ we can extract the intrinsic quadrupole moment $Q_0$ and, and the deformation $\beta$, but we have to keep in mind, that "deformation" is not a directly measurable quantity, but a model-dependent parameter.
+Note that for $K=0$, $I=0$ we have $Q_{IIK}=0$, so the spectroscopic quadrupole moment of the ground state of even-even nuclei is zero, even if the nucleus is deformed. 
 
 %=====================================================================
 \subsection{Rotational-vibrational spectrum}
 %=====================================================================
-Let us start again from the collective Bohr Hamiltonian
+The picture of a deformed nucleus as a rigid rotor is an idealization. In reality, the nuclear shape is not frozen, but can vibrate around the equilibrium deformation. The rich physics of the rotational-vibrational motion is described by the collective Bohr Hamiltonian
 \[
 \op H=-\frac{\hbar^2}{2B_2}\Big[\frac{1}{\beta^4}\frac{\partial}{\partial\beta}\Big(\beta^4\frac{\partial}{\partial\beta}\Big)
 +\frac{1}{\beta^2\sin3\gamma}\frac{\partial}{\partial\gamma}\Big(\sin3\gamma\frac{\partial}{\partial\gamma}\Big)\Big]
@@ -3036,6 +3029,22 @@ The spectrum $\Rightarrow$ rotational bands superimposed on vibrational band-hea
 (The figure is schematic; the vertical scale is arbitrary.)
 
 $\beta$ and $\gamma$ bands are observed in many well-deformed nuclei.
+
+\paragraph{Experimental example: $^{156}$Gd and $^{168}$Er.} Figure~\ref{fig:bgbands} shows the measured low-lying positive-parity bands of two typical well-deformed rare-earth nuclei. Both have a ground-state band with $E(4^+)/E(2^+)=3.24$ ($^{156}$Gd) and $3.31$ ($^{168}$Er), close to the rotor value $10/3$, and strongly collective in-band transitions, $B(E2;2^+_1\to0^+_1)\approx190$ and $210$~W.u.
+\begin{itemize}
+\item At about 1~MeV, i.e.\ at $10$--$13\,E(2^+_1)$, the next bands start. Each of them is again a rotational band, built on a vibrational band head, with practically the same moment of inertia as the ground-state band (the same deformed shape rotates).
+\item The $\gamma$ band ($K^\pi=2^+$: $1154$~keV in $^{156}$Gd, $821$~keV in $^{168}$Er) contains all spins $I\ge2$. Its $E2$ decay to the ground-state band is collective but much weaker than in-band, $B(E2;2^+_\gamma\to0^+_1)\approx4.7$~W.u.\ in both nuclei: the vibration amplitude is small compared with the static deformation $\beta_0$.
+\item In $^{156}$Gd the $K^\pi=0^+_2$ band at $1049$~keV is a good candidate for the $\beta$ vibration, with $B(E2;0^+_2\to2^+_1)=8$~W.u.\ and a rotational band $0^+,2^+,4^+,\dots$ on top of it (in-band $B(E2;4^+\to2^+)=280$~W.u.).
+\item In $^{168}$Er the $0^+_2$ state lies above the $\gamma$ band ($1217$~keV) and its band decays only weakly to the ground-state band ($B(E2;2^+\to0^+_1)=0.4$~W.u.). Many such ``$\beta$ bands'' turned out to be of a different nature (two-quasiparticle or pairing excitations, shape coexistence), and the existence of collective $\beta$ vibrations is still debated (P.~E.~Garrett, J.~Phys.\ G~27, R1 (2001)).
+\item $^{168}$Er has a $K^\pi=4^+$ band at $2056$~keV, i.e.\ at $2.5\,\hbar\omega_\gamma$, which decays to the $\gamma$ band ($B(E2;4^+_{K=4}\to2^+_\gamma)\approx3.5$~W.u.). It is interpreted as the two-phonon $\gamma\gamma$ state with $K=2+2$ (cf.\ the 2nd $\gamma$ band in the scheme above), somewhat anharmonic (H.~G.~B\"orner et al., Phys.\ Rev.\ Lett.\ 66, 691 (1991)).
+\end{itemize}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{beta_gamma_bands.png}
+\caption{Experimental rotational-vibrational spectra of two well-deformed nuclei (ENSDF): ground-state band, $K^\pi=0^+_2$ (``$\beta$'') band, $\gamma$ band ($K^\pi=2^+$) and, in $^{168}$Er, the $K^\pi=4^+$ two-phonon $\gamma\gamma$ candidate (dashed: tentative spins). Numbers are $B(E2)$ values in W.u.: in-band transitions (bold, black arrows) and band-to-band transitions (grey arrows).}
+\label{fig:bgbands}
+\end{figure}
 
 %--- expanded text ---
 \subsection*{Concluding remarks}
