@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.4)  9 DEC 2026 12:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2025.9.4)  10 DEC 2026 17:07
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**NJSF064_block2_expanded.tex
-(./NJSF064_block2_expanded.tex
+**NJSF064_block4.tex
+(./NJSF064_block4.tex
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
 (/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
@@ -630,8 +630,8 @@ File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count310
 \l__pdf_internal_box=\box65
 )
-(./NJSF064_block2_expanded.aux)
-\openout1 = `NJSF064_block2_expanded.aux'.
+No file NJSF064_block4.aux.
+\openout1 = `NJSF064_block4.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 45.
 LaTeX Font Info:    ... okay on input line 45.
@@ -651,7 +651,6 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 45.
 LaTeX Font Info:    ... okay on input line 45.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 45.
 LaTeX Font Info:    ... okay on input line 45.
-
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
 *geometry* verbose mode - [ preamble ] result:
@@ -709,10 +708,8 @@ File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
 Package hyperref Info: Link coloring OFF on input line 45.
-
-(./NJSF064_block2_expanded.out) (./NJSF064_block2_expanded.out)
 \@outlinefile=\write4
-\openout4 = `NJSF064_block2_expanded.out'.
+\openout4 = `NJSF064_block4.out'.
 
 LaTeX Font Info:    Trying to load font information for U+msa on input line 47.
 
@@ -726,52 +723,88 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 47.
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-<s2n_s2p.png, id=81, 476.982pt x 534.798pt>
+
+LaTeX Warning: Reference `fig:S2n' on page 1 undefined on input line 58.
+
+
+LaTeX Warning: Reference `fig:E2plus' on page 1 undefined on input line 58.
+
+<s2n_s2p.png, id=7, 476.982pt x 534.798pt>
 File: s2n_s2p.png Graphic file (type png)
 <use s2n_s2p.png>
 Package pdftex.def Info: s2n_s2p.png  used on input line 69.
 (pdftex.def)             Requested size: 386.96027pt x 433.86948pt.
-<e2plus.png, id=85, 476.982pt x 534.798pt>
+
+LaTeX Warning: Reference `fig:E2plus' on page 1 undefined on input line 74.
+
+
+LaTeX Warning: Reference `sec:rot' on page 1 undefined on input line 74.
+
+<e2plus.png, id=9, 476.982pt x 534.798pt>
 File: e2plus.png Graphic file (type png)
 <use e2plus.png>
 Package pdftex.def Info: e2plus.png  used on input line 78.
 (pdftex.def)             Requested size: 386.96027pt x 433.86948pt.
- [1
+[1
 
 {/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/
-dvips/cm-super/cm-super-t1.enc}] [2 <./s2n_s2p.png>] [3 <./e2plus.png>] [4] [5]
-
+dvips/cm-super/cm-super-t1.enc}] [2 <./s2n_s2p.png>] [3 <./e2plus.png>]
+[4] [5]
 Overfull \hbox (10.74733pt too wide) detected at line 295
 []
  []
 
 [6] [7]
-<sp_spectra.png, id=143, 520.344pt x 607.068pt>
+
+LaTeX Warning: Reference `fig:spspectra' on page 8 undefined on input line 404.
+
+
+
+LaTeX Warning: Reference `fig:radial' on page 8 undefined on input line 404.
+
+<sp_spectra.png, id=68, 520.344pt x 607.068pt>
 File: sp_spectra.png Graphic file (type png)
 <use sp_spectra.png>
 Package pdftex.def Info: sp_spectra.png  used on input line 408.
 (pdftex.def)             Requested size: 386.96027pt x 451.47421pt.
- [8{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
-[9 <./sp_spectra.png>] [10] [11]
-<radial_wf.png, id=168, 520.344pt x 534.798pt>
+[8{/usr/share/texmf/fonts/enc/dvips/cm-super/cm-super-ts1.enc}] [9 <./sp_spectr
+a.png>] [10] [11]
+
+LaTeX Warning: Reference `fig:radial' on page 12 undefined on input line 531.
+
+
+LaTeX Warning: Reference `fig:density' on page 12 undefined on input line 538.
+
+<radial_wf.png, id=91, 520.344pt x 534.798pt>
 File: radial_wf.png Graphic file (type png)
 <use radial_wf.png>
 Package pdftex.def Info: radial_wf.png  used on input line 549.
 (pdftex.def)             Requested size: 455.24411pt x 467.91446pt.
- [12] [13 <./radial_wf.png>]
-<density_profiles.png, id=182, 520.344pt x 375.804pt>
+[12] [13 <./radial_wf.png>]
+<density_profiles.png, id=105, 520.344pt x 375.804pt>
 File: density_profiles.png Graphic file (type png)
 <use density_profiles.png>
 Package pdftex.def Info: density_profiles.png  used on input line 559.
 (pdftex.def)             Requested size: 455.24411pt x 328.80475pt.
- [14 <./density_profiles.png>] [15]
-<sp_evolution_A.png, id=201, 975.645pt x 693.792pt>
+ [14 <./density_profiles.png>]
+
+LaTeX Warning: Reference `fig:spevolA' on page 15 undefined on input line 664.
+
+[15]
+<sp_evolution_A.png, id=124, 975.645pt x 693.792pt>
 File: sp_evolution_A.png Graphic file (type png)
 <use sp_evolution_A.png>
 Package pdftex.def Info: sp_evolution_A.png  used on input line 673.
 (pdftex.def)             Requested size: 455.24411pt x 323.7321pt.
- [16 <./sp_evolution_A.png>] [17] [18]
-<schmidt_lines.png, id=224, 520.344pt x 295.9785pt>
+ [16 <./sp_evolution_A.png>] [17]
+
+LaTeX Warning: Reference `fig:schmidt' on page 18 undefined on input line 801.
+
+
+LaTeX Warning: Reference `fig:schmidt' on page 18 undefined on input line 812.
+
+[18]
+<schmidt_lines.png, id=144, 520.344pt x 295.9785pt>
 File: schmidt_lines.png Graphic file (type png)
 <use schmidt_lines.png>
 Package pdftex.def Info: schmidt_lines.png  used on input line 821.
@@ -786,56 +819,126 @@ it/10.95 '[]\OT1/cmr/m/n/10.95 ([] [])\OML/cmm/m/it/10.95 '[]\OT1/cmr/m/n/10.95
 L/cmm/m/it/10.95 '[]\OT1/cmr/m/n/10.95 ([] [])[]d[]\OML/cmm/m/it/10.95 r[]:
  []
 
-[21] [22]
+[21]
+
+LaTeX Warning: Reference `fig:valspace' on page 22 undefined on input line 977.
+
+
+[22]
 Overfull \hbox (2.1093pt too wide) in paragraph at lines 1056--1057
  []\T1/cmr/bx/n/10.95 Antisymmetrized two-particle wave func-tion[] \T1/cmr/m/n
 /10.95 With $[] \OMS/cmsy/m/n/10.95 ^^Q \OML/cmm/m/it/10.95 '[]\OT1/cmr/m/n/10.
 95 ([])$\T1/cmr/m/n/10.95 , the an-ti-sym-metrized
  []
 
-[23] [24] [25]
-<oxygen_usd.png, id=266, 939.51pt x 476.982pt>
+[23] [24]
+
+LaTeX Warning: Reference `fig:O18USD' on page 25 undefined on input line 1268.
+
+[25]
+
+LaTeX Warning: Reference `fig:O18USD' on page 26 undefined on input line 1270.
+
+<oxygen_usd.png, id=186, 939.51pt x 476.982pt>
 File: oxygen_usd.png Graphic file (type png)
 <use oxygen_usd.png>
 Package pdftex.def Info: oxygen_usd.png  used on input line 1273.
 (pdftex.def)             Requested size: 455.24411pt x 231.12491pt.
- [26 <./oxygen_usd.png>]
+[26 <./oxygen_usd.png>]
 Overfull \hbox (9.51175pt too wide) detected at line 1325
 \OT1/cmr/m/n/10.95 = [] [][]\OML/cmm/m/it/10.95 `\OT1/cmr/m/n/10.95 0 \OML/cmm/
 m/it/10.95 `\OT1/cmr/m/n/10.95 0[]\OML/cmm/m/it/10.95 L[]\OT1/cmr/m/n/10.95 0[]
 [] [] []
  []
 
-[27] [28] [29] [30] [31] [32] [33] [34] [35] [36] [37]
-<weisskopf_rates.png, id=336, 520.344pt x 433.62pt>
+[27] [28] [29]
+
+LaTeX Warning: Reference `sec:rot' on page 30 undefined on input line 1457.
+
+[30] [31] [32] [33] [34]
+
+LaTeX Warning: Reference `sec:coll' on page 35 undefined on input line 1738.
+
+[35] [36]
+
+LaTeX Warning: Reference `fig:weisskopf' on page 37 undefined on input line 187
+3.
+
+
+LaTeX Warning: Reference `fig:bwu' on page 37 undefined on input line 1873.
+
+
+LaTeX Warning: Reference `fig:weisskopf' on page 37 undefined on input line 187
+6.
+
+
+LaTeX Warning: Reference `fig:bwu' on page 37 undefined on input line 1876.
+
+
+LaTeX Warning: Reference `fig:weisskopf' on page 37 undefined on input line 188
+2.
+
+[37]
+
+LaTeX Warning: Reference `sec:coll' on page 38 undefined on input line 1886.
+
+<weisskopf_rates.png, id=248, 520.344pt x 433.62pt>
 File: weisskopf_rates.png Graphic file (type png)
 <use weisskopf_rates.png>
 Package pdftex.def Info: weisskopf_rates.png  used on input line 1897.
 (pdftex.def)             Requested size: 418.82375pt x 349.0336pt.
-<bwu_distribution.png, id=337, 520.344pt x 216.81pt>
+<bwu_distribution.png, id=249, 520.344pt x 216.81pt>
 File: bwu_distribution.png Graphic file (type png)
 <use bwu_distribution.png>
 Package pdftex.def Info: bwu_distribution.png  used on input line 1903.
 (pdftex.def)             Requested size: 455.24411pt x 189.69504pt.
- [38] [39 <./weisskopf_rates.png>]
-<e2plus_3d.png, id=354, 518.7015pt x 474.354pt>
+
+LaTeX Warning: Reference `fig:weisskopf' on page 38 undefined on input line 190
+4.
+
+
+LaTeX Warning: Reference `fig:weisskopf' on page 38 undefined on input line 190
+4.
+
+
+LaTeX Warning: Reference `fig:weisskopf' on page 38 undefined on input line 190
+4.
+
+
+LaTeX Warning: Reference `fig:weisskopf' on page 38 undefined on input line 190
+4.
+
+[38] [39 <./weisskopf_rates.png>]
+<e2plus_3d.png, id=263, 518.7015pt x 474.354pt>
 File: e2plus_3d.png Graphic file (type png)
 <use e2plus_3d.png>
 Package pdftex.def Info: e2plus_3d.png  used on input line 1922.
 (pdftex.def)             Requested size: 341.43307pt x 312.24223pt.
-<be2_chains.png, id=355, 375.804pt x 766.062pt>
+<be2_chains.png, id=264, 375.804pt x 766.062pt>
 File: be2_chains.png Graphic file (type png)
 <use be2_chains.png>
 Package pdftex.def Info: be2_chains.png  used on input line 1930.
 (pdftex.def)             Requested size: 282.24911pt x 575.3867pt.
- [40 <./bwu_distribution.png>] [41 <./e2plus_3d.png>] [42 <./be2_chains.png>] [
-43]
-<multipoles_3d.png, id=384, 595.242pt x 161.622pt>
+
+
+LaTeX Warning: Reference `fig:BE2sys' on page 40 undefined on input line 1939.
+
+
+LaTeX Warning: Reference `fig:E2plus3d' on page 40 undefined on input line 1939
+.
+
+[40 <./bwu_distribution.png>] [41 <./e2plus_3d.png>] [42 <./be2_chains.png>]
+[43]
+
+LaTeX Warning: Reference `fig:multipoles' on page 44 undefined on input line 20
+50.
+
+<multipoles_3d.png, id=293, 595.242pt x 161.622pt>
 File: multipoles_3d.png Graphic file (type png)
 <use multipoles_3d.png>
 Package pdftex.def Info: multipoles_3d.png  used on input line 2074.
 (pdftex.def)             Requested size: 432.48051pt x 117.43063pt.
- [44] [45 <./multipoles_3d.png>]
+[44] [45 <./multipoles_3d.png>]
 Overfull \hbox (5.47914pt too wide) detected at line 2144
 []\OML/cmm/m/it/10.95 [] \OMS/cmsy/m/n/10.95 ^^B \OML/cmm/m/it/10.95 [][][] \
 OT1/cmr/m/n/10.95 = [] []2\OML/cmm/m/it/10.95 ^^V \OT1/cmr/m/n/10.95 2 [][]00[]
@@ -857,12 +960,16 @@ cmm/m/it/10.95 ^^W \OT1/cmr/m/n/10.95 2 [][]20[]\OML/cmm/m/it/10.95 [][] \OT1
  []
 
 [46]
-<beta_gamma_shapes.png, id=401, 354.123pt x 304.5195pt>
+
+LaTeX Warning: Reference `fig:betagamma' on page 47 undefined on input line 223
+4.
+
+<beta_gamma_shapes.png, id=310, 354.123pt x 304.5195pt>
 File: beta_gamma_shapes.png Graphic file (type png)
 <use beta_gamma_shapes.png>
 Package pdftex.def Info: beta_gamma_shapes.png  used on input line 2237.
 (pdftex.def)             Requested size: 341.43307pt x 293.62714pt.
- [47] [48 <./beta_gamma_shapes.png>] [49] [50]
+[47] [48 <./beta_gamma_shapes.png>] [49] [50]
 Overfull \hbox (0.35808pt too wide) detected at line 2408
 [][]\OML/cmm/m/it/10.95 ; [][] \OT1/cmr/m/n/10.95 = [](\OMS/cmsy/m/n/10.95 ^^@\
 OML/cmm/m/it/10.95 i\OT1/cmr/m/n/10.95 )[] [] +\OML/cmm/m/it/10.95 i[][] [] \OT
@@ -870,12 +977,15 @@ OML/cmm/m/it/10.95 i\OT1/cmr/m/n/10.95 )[] [] +\OML/cmm/m/it/10.95 i[][] [] \OT
  []
 
 [51]
-<cd_vibrators.png, id=427, 592.2855pt x 549.252pt>
+
+LaTeX Warning: Reference `fig:Cdvib' on page 52 undefined on input line 2488.
+
+<cd_vibrators.png, id=339, 592.2855pt x 549.252pt>
 File: cd_vibrators.png Graphic file (type png)
 <use cd_vibrators.png>
 Package pdftex.def Info: cd_vibrators.png  used on input line 2491.
 (pdftex.def)             Requested size: 432.48051pt x 401.05957pt.
- [52]
+[52]
 Overfull \hbox (4.01561pt too wide) detected at line 2536
 \OML/cmm/m/it/10.95 B\OT1/cmr/m/n/10.95 (\OML/cmm/m/it/10.95 E\OT1/cmr/m/n/10.9
 5 2\OML/cmm/m/it/10.95 ; \OT1/cmr/m/n/10.95 2[] \OMS/cmsy/m/n/10.95 ! \OT1/cmr/
@@ -884,41 +994,72 @@ cmm/m/it/10.95 R[][][][];  ^^Z \OT1/cmr/m/n/10.95 = [] = []\OML/cmm/m/it/10.95
 ;  ![] \OT1/cmr/m/n/10.95 = []\OML/cmm/m/it/10.95 :
  []
 
-<vibrator_be2.png, id=434, 362.664pt x 315.6885pt>
+<vibrator_be2.png, id=345, 362.664pt x 315.6885pt>
 File: vibrator_be2.png Graphic file (type png)
 <use vibrator_be2.png>
 Package pdftex.def Info: vibrator_be2.png  used on input line 2546.
 (pdftex.def)             Requested size: 327.7763pt x 285.32127pt.
-[53] [54 <./cd_vibrators.png>] [55 <./vibrator_be2.png>] [56] [57] [58]
-[59]
-<axial_rotor_spectra.png, id=480, 526.914pt x 284.1525pt>
+
+LaTeX Warning: Reference `fig:vibBE2' on page 53 undefined on input line 2551.
+
+[53] [54 <./cd_vibrators.png>]
+
+LaTeX Warning: Reference `fig:Cdvib' on page 55 undefined on input line 2560.
+
+[55 <./vibrator_be2.png>] [56] [57] [58] [59]
+
+LaTeX Warning: Reference `fig:axrotor' on page 60 undefined on input line 2802.
+
+
+
+LaTeX Warning: Reference `fig:axrotor' on page 60 undefined on input line 2812.
+
+
+<axial_rotor_spectra.png, id=389, 526.914pt x 284.1525pt>
 File: axial_rotor_spectra.png Graphic file (type png)
 <use axial_rotor_spectra.png>
 Package pdftex.def Info: axial_rotor_spectra.png  used on input line 2815.
 (pdftex.def)             Requested size: 432.48051pt x 233.22768pt.
- [60] [61 <./axial_rotor_spectra.png>] [62] [63] [64]
-<beta_gamma_bands.png, id=510, 456.615pt x 320.2875pt>
+[60] [61 <./axial_rotor_spectra.png>] [62] [63]
+
+LaTeX Warning: Reference `fig:bgbands' on page 64 undefined on input line 3033.
+
+
+[64]
+<beta_gamma_bands.png, id=419, 456.615pt x 320.2875pt>
 File: beta_gamma_bands.png Graphic file (type png)
 <use beta_gamma_bands.png>
 Package pdftex.def Info: beta_gamma_bands.png  used on input line 3044.
 (pdftex.def)             Requested size: 455.24411pt x 319.3386pt.
- [65] [66 <./beta_gamma_bands.png>] (./NJSF064_block2_expanded.aux)
+ [65] [66 <./beta_gamma_bands.png>] (./NJSF064_block4.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-01-22>
  ***********
-Package rerunfilecheck Info: File `NJSF064_block2_expanded.out' has not changed
-.
-(rerunfilecheck)             Checksum: 65550AB1CA1B4D93FFE35D6E62C17274;4569.
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `NJSF064_block4.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `NJSF064_block4.out':
+(rerunfilecheck)             Before: <no file>
+(rerunfilecheck)             After:  65550AB1CA1B4D93FFE35D6E62C17274;4569.
  ) 
 Here is how much of TeX's memory you used:
- 25789 strings out of 474222
- 488393 string characters out of 5748734
+ 25762 strings out of 474222
+ 487781 string characters out of 5748734
  1971975 words of memory out of 5000000
- 47521 multiletter control sequences out of 15000+600000
+ 47500 multiletter control sequences out of 15000+600000
  578542 words of font info for 93 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 102i,13n,107p,2043b,906s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 102i,13n,107p,2034b,906s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></us
 r/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texl
@@ -948,10 +1089,10 @@ m-super/sfrm0800.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm0900.pfb
 onts/type1/public/cm-super/sfrm1095.pfb></usr/share/texmf/fonts/type1/public/cm
 -super/sfrm1200.pfb></usr/share/texmf/fonts/type1/public/cm-super/sfrm1728.pfb>
 </usr/share/texmf/fonts/type1/public/cm-super/sfti1095.pfb>
-Output written on NJSF064_block2_expanded.pdf (66 pages, 4715117 bytes).
+Output written on NJSF064_block4.pdf (66 pages, 4711758 bytes).
 PDF statistics:
- 697 PDF objects out of 1000 (max. 8388607)
- 516 compressed objects within 6 object streams
+ 605 PDF objects out of 1000 (max. 8388607)
+ 427 compressed objects within 5 object streams
  140 named destinations out of 1000 (max. 500000)
- 259 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 115 words of extra memory for PDF output out of 10000 (max. 10000000)
 
