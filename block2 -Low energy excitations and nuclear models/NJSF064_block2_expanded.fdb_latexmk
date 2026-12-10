@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796813055.36833 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1796813112.12462 0
+["pdflatex"] 1796814489.62188 "NJSF064_block2_expanded.tex" "NJSF064_block2_expanded.pdf" "NJSF064_block2_expanded" 1796814534.59947 0
   "/etc/texmf/web2c/texmf.cnf" 1756997797.69912 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecbx1095.tfm" 1136768653 3584 21b378cca2e40816b0e6d74a4dc98f04 ""
@@ -207,9 +207,9 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1756998533.77461 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1756998579 8214474 c258e9409c82f9998d352d6cdb6a9883 ""
-  "NJSF064_block2_expanded.aux" 1796813110.56582 29436 80ed1cd44a2089d27504528dc0464791 "pdflatex"
-  "NJSF064_block2_expanded.out" 1796813110.57382 4569 65550ab1ca1b4d93ffe35d6e62c17274 "pdflatex"
-  "NJSF064_block2_expanded.tex" 1796813008.49415 203474 3c497c726c579c2cfe6ca41519141dbe ""
+  "NJSF064_block2_expanded.aux" 1796814533.70228 29436 80ed1cd44a2089d27504528dc0464791 "pdflatex"
+  "NJSF064_block2_expanded.out" 1796814533.70628 4569 65550ab1ca1b4d93ffe35d6e62c17274 "pdflatex"
+  "NJSF064_block2_expanded.tex" 1796814488.89228 203456 b411198812bd7be8a86771e7d4062a27 ""
   "axial_rotor_spectra.png" 1796808524.59395 86157 b14febcdb460453d51b5c5be7dc9c2d9 ""
   "be2_chains.png" 1796116868.62538 386556 819b32cc497b437d8d4a2a939bfc9455 ""
   "beta_gamma_bands.png" 1796812985.7858 121369 400e82767235f0844a516e5bd6177869 ""
